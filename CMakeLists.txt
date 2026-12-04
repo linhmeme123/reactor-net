@@ -19,3 +19,8 @@ target_include_directories(reactor-net PRIVATE include)
 # Milestone 1: blocking TCP echo client
 add_executable(echo_client client/echo_client.cpp src/net_utils.cpp)
 target_include_directories(echo_client PRIVATE include)
+
+# Kiểm thử tích hợp: ctest --test-dir build --output-on-failure
+enable_testing()
+add_test(NAME echo_integration
+         COMMAND ${CMAKE_SOURCE_DIR}/tests/test_echo.sh ${CMAKE_BINARY_DIR})
