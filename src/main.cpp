@@ -57,8 +57,14 @@ void handle_client(int client_fd, const std::string& peer) {
     std::size_t total = 0;
 
     while (!g_stop) {
-        // 7a. recv() chặn cho tới khi có dữ liệu, FIN (trả 0) hoặc lỗi
-        ssize_t bytes_received = net::recv_some(client_fd, buffer, sizeof(buffer));
+        // 7a. recv() chặn cho tới khi có dữ liệu, FIN (trả 0) hoặc lỗi.
+        //     Gọi recv() trực tiếp (không dùng recv_some) để khi Ctrl+C,
+        //     EINTR đưa ta về đầu vòng lặp kiểm tra g_stop.
+        ssize_t bytes_received = recv(client_fd, buffer, sizeof(buffer), 0);
+
+        if (bytes_received < 0 && errno == EINTR) {
+            continue;
+        }
 
         if (bytes_received == 0) {
             std::cout << "[" << peer << "] Client disconnected ("
