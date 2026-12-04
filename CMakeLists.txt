@@ -15,3 +15,7 @@ add_compile_options(-Wall -Wextra -Wpedantic)
 # Milestone 1: blocking TCP echo server
 add_executable(reactor-net src/main.cpp src/net_utils.cpp)
 target_include_directories(reactor-net PRIVATE include)
+
+# Milestone 1: blocking TCP echo client
+add_executable(echo_client client/echo_client.cpp src/net_utils.cpp)
+target_include_directories(echo_client PRIVATE include)
