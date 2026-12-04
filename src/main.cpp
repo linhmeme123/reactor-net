@@ -104,6 +104,9 @@ int main(int argc, char* argv[]) {
         return EXIT_FAILURE;
     }
 
+    // Đẩy log ra ngay (kể cả khi stdout là file/pipe, ví dụ docker logs)
+    std::cout.setf(std::ios::unitbuf);
+
     install_signal_handlers();
 
     // 1. Create socket (IPv4, TCP)
