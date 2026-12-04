@@ -1,0 +1,8 @@
+# Không gửi các thư mục/tệp không cần thiết vào build context
+.git
+build/
+reactor-net
+*.o
+*.out
+*.pcap
+.DS_Store

@@ -1,5 +1,13 @@
+# Build output
 build/
 reactor-net
-.DS_Store
 *.o
 *.out
+
+# Captures
+*.pcap
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

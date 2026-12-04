@@ -1,0 +1,20 @@
+# Môi trường phát triển ReactorNet (Ubuntu 24.04)
+# Dùng:  docker compose up -d --build
+#        docker compose exec dev bash
+services:
+  dev:
+    build: .
+    image: reactornet-dev
+    container_name: reactornet-dev
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    ports:
+      - "127.0.0.1:8080:8080"
+    # tcpdump cần quyền bắt gói tin
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    stdin_open: true
+    tty: true
+    command: ["/bin/bash"]
