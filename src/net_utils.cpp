@@ -8,7 +8,6 @@
 
 // macOS không có MSG_NOSIGNAL; khi đó ta bỏ qua SIGPIPE bằng signal().
 #ifndef MSG_NOSIGNAL
-#define MSG_NOSIGNAL 0
 #endif
 
 namespace net {
