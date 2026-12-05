@@ -27,6 +27,17 @@ add_test(NAME echo_integration
 
 # Milestone 2 - Non-blocking Reactor Server
 
-add_executable(reactor-net-epoll src/reactor_main.cpp src/net_utils.cpp)
+add_executable(reactor-net-epoll
+    src/reactor_main.cpp
+    src/reactor_server.cpp
+    src/connection.cpp
+    src/net_utils.cpp
+)
 
 target_include_directories(reactor-net-epoll PRIVATE include)
+
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+add_test(NAME reactor_integration
+         COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_reactor.py
+                 $<TARGET_FILE:reactor-net-epoll>)
+set_tests_properties(reactor_integration PROPERTIES TIMEOUT 45)
