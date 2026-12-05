@@ -1,9 +1,6 @@
 # ReactorNet
 
-Dự án xây dựng TCP server bằng C++ trên Linux, đi từ blocking server tới
-mô hình **Reactor** (I/O multiplexing với `epoll`).
-
-**Trạng thái: Milestone 1 – Blocking TCP Echo Server** ✅
+Dự án xây dựng TCP server bằng C++ trên Linux.
 
 ## Cấu trúc thư mục
 
@@ -22,29 +19,17 @@ mô hình **Reactor** (I/O multiplexing với `epoll`).
 └── CMakeLists.txt
 ```
 
-## 1. Lệnh chạy để vào terminal bên trong môi trường Ubuntu
+## 1. Lệnh chạy để vào terminal bên trong môi trường Ubuntu bằng terminal trên macOS 
 
-Cách 1 – Docker Compose (khuyên dùng):
-
+Dừng container:
 ```bash
-docker compose up -d --build
-docker compose exec dev bash        # vào shell trong container, thư mục /workspace
-docker compose down                 # khi xong việc
+docker stop reactornet-dev
 ```
-
-Cách 2 – Docker thuần:
-
+Mở lại container:
 ```bash
-docker build -t reactornet-dev .
-docker run -it \
-  --name reactornet-dev \
-  -p 127.0.0.1:8080:8080 \
-  --cap-add NET_ADMIN --cap-add NET_RAW \
-  -v "$PWD":/workspace \
-  reactornet-dev
+docker start reactornet-dev
 ```
-
-Cổng 8080 của container được publish ra `127.0.0.1:8080` trên máy host.
+Chạy trong workspace thì dùng cửa sổ vscode có workspace 
 
 ## 2. Build (trong container)
 
@@ -92,16 +77,3 @@ ss -tlnp                                   # socket đang LISTEN và tiến trì
 ss -tanp '( sport = :8080 )'               # các kết nối tới server
 tcpdump -i lo -nn -S 'tcp port 8080'       # xem bắt tay 3 bước, dữ liệu, FIN
 ```
-
-## 6. Hạn chế đã biết
-
-Server **chặn** và **một luồng**: chỉ phục vụ một client tại một thời điểm.
-Client thứ hai kết nối được nhưng không nhận echo cho tới khi client đầu
-ngắt kết nối. Xem [docs/04-blocking-server-limitation.md](docs/04-blocking-server-limitation.md).
-
-## Tài liệu
-
-- [01 – Bắt tay 3 bước và đóng kết nối](docs/01-tcp-three-way-handshake.md)
-- [02 – 8 system call socket](docs/02-socket-syscalls.md)
-- [03 – TIME_WAIT và SO_REUSEADDR](docs/03-time-wait-so-reuseaddr.md)
-- [04 – Hạn chế của blocking server](docs/04-blocking-server-limitation.md)

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(ReactorNet VERSION 0.1.0 LANGUAGES CXX)
+project(ReactorNet VERSION 0.2.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -24,3 +24,9 @@ target_include_directories(echo_client PRIVATE include)
 enable_testing()
 add_test(NAME echo_integration
          COMMAND ${CMAKE_SOURCE_DIR}/tests/test_echo.sh ${CMAKE_BINARY_DIR})
+
+# Milestone 2 - Non-blocking Reactor Server
+
+add_executable(reactor-net-epoll src/reactor_main.cpp src/net_utils.cpp)
+
+target_include_directories(reactor-net-epoll PRIVATE include)
