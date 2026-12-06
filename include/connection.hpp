@@ -4,8 +4,6 @@
 #include <cstddef>
 #include <vector>
 
-#include "protocol.hpp"
-
 class Connection
 {
 public:
@@ -23,5 +21,4 @@ private:
 
     std::size_t write_offset_ = 0;
     bool process_messages();
-    bool handle_message(const rnp::Message& message);
 };

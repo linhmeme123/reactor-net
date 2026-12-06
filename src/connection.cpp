@@ -1,4 +1,5 @@
 #include "connection.hpp"
+#include "message_handler.hpp"
 #include "net_utils.hpp"
 
 #include <cerrno>
@@ -47,7 +48,7 @@ bool Connection::handle_read()
     if (n == 0)
     {
         if (!input_buffer_.empty())
-            std::cerr << "Incomplete message at EOF";
+            std::cerr << "Incomplete message at EOF\n";
         return false;
     }
 
@@ -121,61 +122,14 @@ bool Connection::process_messages()
         input_buffer_.begin(),
         input_buffer_.begin() + consumed);
 
-    return handle_message(message);
-}
-
-bool Connection::handle_message(const rnp::Message &message)
-{
-    switch (message.header.type)
+    auto response = rnp::handle_message(message);
+    if (!response)
     {
-    case rnp::MessageType::PING:
-    {
-        if (!message.payload.empty())
-            return false;
-
-        output_buffer_ = rnp::encode(
-            rnp::MessageType::PONG,
-            {});
-
-        break;
-    }
-
-    case rnp::MessageType::ECHO:
-    {
-        output_buffer_ = rnp::encode(
-            rnp::MessageType::ECHO,
-            message.payload);
-
-        break;
-    }
-
-    case rnp::MessageType::UPPERCASE:
-    {
-        auto payload = message.payload;
-
-        for (auto &byte : payload)
-        {
-            if (byte >= 'a' && byte <= 'z')
-            {
-                byte = byte - 'a' + 'A';
-            }
-        }
-
-        output_buffer_ = rnp::encode(
-            rnp::MessageType::UPPERCASE,
-            payload);
-
-        break;
-    }
-
-    default:
-    {
-        std::cerr << "Unsupported message type\n";
+        std::cerr << "[FD " << fd_ << "] Unsupported request or invalid payload\n";
         return false;
     }
-    }
 
+    output_buffer_ = rnp::encode(response->header.type, response->payload);
     write_offset_ = 0;
-
     return true;
 }

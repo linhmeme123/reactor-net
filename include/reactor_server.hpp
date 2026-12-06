@@ -34,5 +34,5 @@ private:
     std::uint16_t port_;
     int server_fd_ = -1;
     int epoll_fd_ = -1;
-    std::unordered_map<int, Connection> connections_;
+    std::unordered_map<int, Connection> connections_;// ánh xạ FD của client -> trạng thái của client
 };

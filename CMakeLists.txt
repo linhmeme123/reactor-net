@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(ReactorNet VERSION 0.2.0 LANGUAGES CXX)
+project(ReactorNet VERSION 0.3.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -25,13 +25,14 @@ enable_testing()
 add_test(NAME echo_integration
          COMMAND ${CMAKE_SOURCE_DIR}/tests/test_echo.sh ${CMAKE_BINARY_DIR})
 
-# Milestone 2 - Non-blocking Reactor Server
+# Milestone 2/3 - Non-blocking Reactor Protocol Server
 
 add_executable(reactor-net-epoll
     src/reactor_main.cpp
     src/reactor_server.cpp
     src/connection.cpp
     src/protocol.cpp
+    src/message_handler.cpp
     src/net_utils.cpp
 )
 
@@ -40,8 +41,8 @@ target_include_directories(reactor-net-epoll PRIVATE include)
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 add_test(NAME reactor_integration
          COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_reactor.py
-                 $<TARGET_FILE:reactor-net-epoll>)
-set_tests_properties(reactor_integration PROPERTIES TIMEOUT 45)
+                 $<TARGET_FILE:reactor-net-epoll> $<TARGET_FILE:protocol_client>)
+set_tests_properties(reactor_integration PROPERTIES TIMEOUT 60)
 
 add_executable(test_protocol
     tests/test_protocol.cpp
@@ -54,3 +55,23 @@ add_test(
     NAME protocol_unit
     COMMAND test_protocol
 )
+
+add_executable(protocol_client
+    client/protocol_client.cpp src/protocol.cpp src/net_utils.cpp)
+target_include_directories(protocol_client PRIVATE include)
+
+add_executable(test_message_handler
+    tests/test_message_handler.cpp src/message_handler.cpp)
+target_include_directories(test_message_handler PRIVATE include)
+add_test(NAME message_handler_unit COMMAND test_message_handler)
+
+add_executable(test_connection_protocol
+    tests/test_connection_protocol.cpp src/connection.cpp
+    src/message_handler.cpp src/protocol.cpp src/net_utils.cpp)
+target_include_directories(test_connection_protocol PRIVATE include)
+add_test(NAME connection_protocol_unit COMMAND test_connection_protocol)
+
+add_test(NAME protocol_client_integration
+         COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_protocol_client.py
+                 $<TARGET_FILE:protocol_client>)
+set_tests_properties(protocol_client_integration PROPERTIES TIMEOUT 45)
