@@ -1,3 +1,4 @@
+
 #include "reactor_server.hpp"
 #include "net_utils.hpp"
 
@@ -10,7 +11,8 @@
 #include <sys/socket.h>
 #include <unistd.h>
 
-ReactorServer::ReactorServer(std::uint16_t port) : port_(port)
+ReactorServer::ReactorServer(std::uint16_t port)
+    : port_(port)
 {
 }
 
@@ -21,7 +23,11 @@ ReactorServer::~ReactorServer()
 
 int ReactorServer::create_server_socket()
 {
-    int fd = socket(AF_INET, SOCK_STREAM | SOCK_NONBLOCK | SOCK_CLOEXEC, 0);
+    int fd = socket(
+        AF_INET,
+        SOCK_STREAM | SOCK_NONBLOCK | SOCK_CLOEXEC,
+        0);
+
     if (fd == -1)
     {
         std::cerr << net::errno_message("socket") << '\n';
@@ -29,7 +35,9 @@ int ReactorServer::create_server_socket()
     }
 
     int opt = 1;
-    if (setsockopt(fd, SOL_SOCKET, SO_REUSEADDR, &opt, sizeof(opt)) == -1)
+
+    if (setsockopt(fd, SOL_SOCKET, SO_REUSEADDR,
+                   &opt, sizeof(opt)) == -1)
     {
         std::cerr << net::errno_message("setsockopt") << '\n';
         close(fd);
@@ -37,11 +45,13 @@ int ReactorServer::create_server_socket()
     }
 
     sockaddr_in address{};
+
     address.sin_family = AF_INET;
     address.sin_port = htons(port_);
     address.sin_addr.s_addr = htonl(INADDR_ANY);
 
-    if (bind(fd, reinterpret_cast<sockaddr *>(&address), sizeof(address)) == -1)
+    if (bind(fd, reinterpret_cast<sockaddr *>(&address),
+             sizeof(address)) == -1)
     {
         std::cerr << net::errno_message("bind") << '\n';
         close(fd);
@@ -61,10 +71,12 @@ int ReactorServer::create_server_socket()
 bool ReactorServer::initialize()
 {
     server_fd_ = create_server_socket();
+
     if (server_fd_ == -1)
         return false;
 
     epoll_fd_ = epoll_create1(EPOLL_CLOEXEC);
+
     if (epoll_fd_ == -1)
     {
         std::cerr << net::errno_message("epoll_create1") << '\n';
@@ -80,36 +92,50 @@ bool ReactorServer::initialize()
     return true;
 }
 
-bool ReactorServer::add_to_epoll(int fd, std::uint32_t events)
+bool ReactorServer::add_to_epoll(
+    int fd, std::uint32_t events)
 {
     epoll_event event{};
+
     event.events = events;
     event.data.fd = fd;
-    return epoll_ctl(epoll_fd_, EPOLL_CTL_ADD, fd, &event) == 0;
+
+    return epoll_ctl(
+               epoll_fd_, EPOLL_CTL_ADD, fd, &event) == 0;
 }
 
-bool ReactorServer::modify_epoll(int fd, std::uint32_t events)
+bool ReactorServer::modify_epoll(
+    int fd, std::uint32_t events)
 {
     epoll_event event{};
+
     event.events = events;
     event.data.fd = fd;
-    return epoll_ctl(epoll_fd_, EPOLL_CTL_MOD, fd, &event) == 0;
+
+    return epoll_ctl(
+               epoll_fd_, EPOLL_CTL_MOD, fd, &event) == 0;
 }
 
 bool ReactorServer::handle_accept()
 {
     sockaddr_in client_addr{};
     socklen_t client_len = sizeof(client_addr);
-    int client_fd = accept4(server_fd_,
-                            reinterpret_cast<sockaddr *>(&client_addr),
-                            &client_len,
-                            SOCK_NONBLOCK | SOCK_CLOEXEC);
+
+    int client_fd = accept4(
+        server_fd_,
+        reinterpret_cast<sockaddr *>(&client_addr),
+        &client_len,
+        SOCK_NONBLOCK | SOCK_CLOEXEC);
 
     if (client_fd == -1)
     {
-        if (errno == EAGAIN || errno == EWOULDBLOCK ||
-            errno == EINTR || errno == ECONNABORTED)
+        if (errno == EAGAIN ||
+            errno == EWOULDBLOCK ||
+            errno == EINTR ||
+            errno == ECONNABORTED)
+        {
             return true;
+        }
 
         std::cerr << net::errno_message("accept4") << '\n';
         return false;
@@ -122,22 +148,32 @@ bool ReactorServer::handle_accept()
         return true;
     }
 
-    connections_.try_emplace(client_fd);
-    std::cout << "Client connected. FD: " << client_fd << '\n';
+    // CHANGED: Pass client_fd to Connection constructor
+    connections_.try_emplace(client_fd, client_fd);
+
+    std::cout << "Client connected. FD: "
+              << client_fd << '\n';
+
     return true;
 }
 
 void ReactorServer::close_connection(int fd)
 {
     epoll_ctl(epoll_fd_, EPOLL_CTL_DEL, fd, nullptr);
+
     close(fd);
+
     connections_.erase(fd);
-    std::cout << "Client disconnected. FD: " << fd << '\n';
+
+    std::cout << "Client disconnected. FD: "
+              << fd << '\n';
 }
 
-void ReactorServer::handle_client_event(int fd, std::uint32_t events)
+void ReactorServer::handle_client_event(
+    int fd, std::uint32_t events)
 {
     auto it = connections_.find(fd);
+
     if (it == connections_.end())
         return;
 
@@ -148,13 +184,22 @@ void ReactorServer::handle_client_event(int fd, std::uint32_t events)
     }
 
     Connection &connection = it->second;
+
     bool alive = true;
+
+    // Output state before handling the event
     bool was_pending = connection.has_pending_output();
 
     if (!was_pending && (events & EPOLLIN))
-        alive = connection.handle_read(fd);
+    {
+        // CHANGED: Connection already stores fd_
+        alive = connection.handle_read();
+    }
     else if (was_pending && (events & EPOLLOUT))
-        alive = connection.handle_write(fd);
+    {
+        // CHANGED: Connection already stores fd_
+        alive = connection.handle_write();
+    }
 
     if (!alive)
     {
@@ -162,16 +207,26 @@ void ReactorServer::handle_client_event(int fd, std::uint32_t events)
         return;
     }
 
+    // Recheck output state after processing
     bool has_pending = connection.has_pending_output();
+
     if (was_pending != has_pending)
     {
-        std::uint32_t next_event = has_pending ? EPOLLOUT : EPOLLIN;
+        std::uint32_t next_event =
+            has_pending ? EPOLLOUT : EPOLLIN;
+
         if (!modify_epoll(fd, next_event))
+        {
+            std::cerr << net::errno_message("epoll MOD")
+                      << '\n';
+
             close_connection(fd);
+        }
     }
 }
 
-bool ReactorServer::run(const volatile std::sig_atomic_t &stop)
+bool ReactorServer::run(
+    const volatile std::sig_atomic_t &stop)
 {
     if (!initialize())
     {
@@ -180,19 +235,28 @@ bool ReactorServer::run(const volatile std::sig_atomic_t &stop)
     }
 
     epoll_event events[MAX_EVENTS]{};
-    std::cout << "ReactorNet Non-blocking Server listening on 0.0.0.0:"
+
+    std::cout << "ReactorNet Protocol Server listening on 0.0.0.0:"
               << port_ << '\n';
 
     bool failed = false;
+
     while (!stop && !failed)
     {
-        int ready = epoll_wait(epoll_fd_, events, MAX_EVENTS, 1000);
+        int ready = epoll_wait(
+            epoll_fd_,
+            events,
+            MAX_EVENTS,
+            1000);
+
         if (ready == -1)
         {
             if (errno == EINTR)
                 continue;
 
-            std::cerr << net::errno_message("epoll_wait") << '\n';
+            std::cerr << net::errno_message("epoll_wait")
+                      << '\n';
+
             failed = true;
             break;
         }
@@ -200,6 +264,7 @@ bool ReactorServer::run(const volatile std::sig_atomic_t &stop)
         for (int i = 0; i < ready && !stop; ++i)
         {
             int fd = events[i].data.fd;
+
             std::uint32_t event = events[i].events;
 
             if (fd == server_fd_)
@@ -224,14 +289,19 @@ bool ReactorServer::run(const volatile std::sig_atomic_t &stop)
     }
 
     cleanup();
+
     std::cout << "Server stopped\n";
+
     return !failed;
 }
 
 void ReactorServer::cleanup()
 {
     for (const auto &entry : connections_)
+    {
         close(entry.first);
+    }
+
     connections_.clear();
 
     if (epoll_fd_ != -1)

@@ -31,6 +31,7 @@ add_executable(reactor-net-epoll
     src/reactor_main.cpp
     src/reactor_server.cpp
     src/connection.cpp
+    src/protocol.cpp
     src/net_utils.cpp
 )
 
@@ -42,7 +43,6 @@ add_test(NAME reactor_integration
                  $<TARGET_FILE:reactor-net-epoll>)
 set_tests_properties(reactor_integration PROPERTIES TIMEOUT 45)
 
-# Milestone 3: Protocol unit tests
 add_executable(test_protocol
     tests/test_protocol.cpp
     src/protocol.cpp

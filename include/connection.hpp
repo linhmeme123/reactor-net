@@ -1,24 +1,27 @@
 #pragma once
 
-#include <array>
+#include <cstdint>
 #include <cstddef>
+#include <vector>
 
-// Giữ trạng thái echo của một client. ReactorServer sở hữu và đóng socket;
-// Connection chỉ quản lý buffer và tiến độ đọc/ghi trên socket đó.
+#include "protocol.hpp"
+
 class Connection
 {
 public:
-    // true: giữ kết nối; false: EOF hoặc lỗi, cần đóng kết nối.
-    // Chỉ đọc khi không có output chờ gửi; chỉ ghi khi có output chờ gửi.
-    bool handle_read(int fd);
-    bool handle_write(int fd);
-
+    static constexpr std::size_t BUFFER_SIZE = 4096;
+    explicit Connection(int fd);
+    bool handle_read();
+    bool handle_write();
     bool has_pending_output() const noexcept;
+    int fd() const;
 
 private:
-    static constexpr std::size_t BUFFER_SIZE = 4096;
+    int fd_;
+    std::vector<std::uint8_t> input_buffer_;
+    std::vector<std::uint8_t> output_buffer_;
 
-    std::array<char, BUFFER_SIZE> output_buffer_{};
-    std::size_t size_ = 0;
     std::size_t write_offset_ = 0;
+    bool process_messages();
+    bool handle_message(const rnp::Message& message);
 };
