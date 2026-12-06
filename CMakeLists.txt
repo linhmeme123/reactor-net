@@ -41,3 +41,16 @@ add_test(NAME reactor_integration
          COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_reactor.py
                  $<TARGET_FILE:reactor-net-epoll>)
 set_tests_properties(reactor_integration PROPERTIES TIMEOUT 45)
+
+# Milestone 3: Protocol unit tests
+add_executable(test_protocol
+    tests/test_protocol.cpp
+    src/protocol.cpp
+)
+
+target_include_directories(test_protocol PRIVATE include)
+
+add_test(
+    NAME protocol_unit
+    COMMAND test_protocol
+)

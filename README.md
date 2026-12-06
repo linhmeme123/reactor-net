@@ -11,9 +11,13 @@ Dự án xây dựng TCP server bằng C++ trên Linux.
 ├── src/reactor_server.cpp  # Socket lắng nghe, epoll, quản lý các client
 ├── src/connection.cpp      # Buffer và xử lý đọc/ghi của một client
 ├── src/net_utils.cpp       # send_all, recv_exact, parse_port, errno_message
+├── include/message_handler.cpp # xử lý PING, ECHO, UPPERCASE 
+├── include/protocol.cpp.   # encode, decode, validate message 
 ├── include/reactor_server.hpp
 ├── include/connection.hpp
 ├── include/net_utils.hpp
+├── include/protocol.hpp    # khai báo cấu trúc và kiểu message
+├── include/message_handler.hpp # Khai báo các hàm xử lý yêu cầu 
 ├── client/echo_client.cpp  # Blocking echo client
 ├── tests/test_echo.sh      # Kiểm thử tích hợp (chạy qua ctest)
 ├── tests/test_reactor.py   # Nhiều client, dữ liệu lớn, half-close và shutdown
