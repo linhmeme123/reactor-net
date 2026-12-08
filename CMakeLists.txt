@@ -75,3 +75,23 @@ add_test(NAME protocol_client_integration
          COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_protocol_client.py
                  $<TARGET_FILE:protocol_client>)
 set_tests_properties(protocol_client_integration PROPERTIES TIMEOUT 45)
+
+find_package(Threads REQUIRED)
+
+add_executable(test_thread_pool
+    tests/test_thread_pool.cpp
+    src/thread_pool.cpp
+)
+
+target_include_directories(
+    test_thread_pool PRIVATE include
+)
+
+target_link_libraries(
+    test_thread_pool PRIVATE Threads::Threads
+)
+
+add_test(
+    NAME thread_pool_unit
+    COMMAND test_thread_pool
+)
