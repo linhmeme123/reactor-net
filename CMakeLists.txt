@@ -95,3 +95,21 @@ add_test(
     NAME thread_pool_unit
     COMMAND test_thread_pool
 )
+
+add_executable(test_completion_queue
+    tests/test_completion_queue.cpp
+    src/completion_queue.cpp
+)
+
+target_include_directories(
+    test_completion_queue PRIVATE include
+)
+
+target_link_libraries(
+    test_completion_queue PRIVATE Threads::Threads
+)
+
+add_test(
+    NAME completion_queue_unit
+    COMMAND test_completion_queue
+)
