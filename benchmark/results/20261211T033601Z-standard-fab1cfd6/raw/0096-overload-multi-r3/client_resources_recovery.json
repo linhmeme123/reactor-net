@@ -1,0 +1,112 @@
+[
+  {
+    "t": 6154.412359299,
+    "user_s": 0.0,
+    "system_s": 0.0,
+    "rss_kib": 1060,
+    "threads": 1,
+    "fds": 3,
+    "voluntary": 5,
+    "involuntary": 0
+  },
+  {
+    "t": 6154.618623757,
+    "user_s": 0.0,
+    "system_s": 0.02,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 3710,
+    "involuntary": 1804
+  },
+  {
+    "t": 6154.819183632,
+    "user_s": 0.01,
+    "system_s": 0.03,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 8248,
+    "involuntary": 4042
+  },
+  {
+    "t": 6155.020422882,
+    "user_s": 0.01,
+    "system_s": 0.05,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 12906,
+    "involuntary": 6356
+  },
+  {
+    "t": 6155.225950882,
+    "user_s": 0.02,
+    "system_s": 0.07,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 17604,
+    "involuntary": 8687
+  },
+  {
+    "t": 6155.427030508,
+    "user_s": 0.03,
+    "system_s": 0.09,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 22222,
+    "involuntary": 10975
+  },
+  {
+    "t": 6155.632860174,
+    "user_s": 0.03,
+    "system_s": 0.11,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 26958,
+    "involuntary": 13328
+  },
+  {
+    "t": 6155.837625174,
+    "user_s": 0.04,
+    "system_s": 0.13,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 31691,
+    "involuntary": 15677
+  },
+  {
+    "t": 6156.042360174,
+    "user_s": 0.05,
+    "system_s": 0.14,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 36408,
+    "involuntary": 18018
+  },
+  {
+    "t": 6156.247181633,
+    "user_s": 0.06,
+    "system_s": 0.16,
+    "rss_kib": 3248,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 41128,
+    "involuntary": 20351
+  },
+  {
+    "t": 6156.451713883,
+    "user_s": 0.06,
+    "system_s": 0.17,
+    "rss_kib": null,
+    "threads": 1,
+    "fds": 0,
+    "voluntary": 44975,
+    "involuntary": 22262
+  }
+]

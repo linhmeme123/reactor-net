@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build (nếu cần) rồi chạy echo server
+# Build (nếu cần) rồi chạy server (đa luồng + non-blocking)
 # Dùng: ./scripts/run_server.sh [port]
 set -euo pipefail
 cd "$(dirname "$0")/.."

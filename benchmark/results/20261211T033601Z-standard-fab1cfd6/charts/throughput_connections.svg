@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial,sans-serif">
+<rect width="900" height="540" fill="white"/>
+<text x="30.0" y="34.0" text-anchor="start" font-size="24" fill="#0f172a">Throughput vs concurrent connections</text>
+<text x="30.0" y="53.0" text-anchor="start" font-size="12" fill="#334155">Median across acceptable runs · categorical x spacing · missing data omitted</text>
+<text x="92.0" y="63.0" text-anchor="start" font-size="13" fill="#334155">Successful req/s</text>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="374.0" text-anchor="end" font-size="13" fill="#334155">0</text>
+<line x1="92.00" y1="310.40" x2="860.00" y2="310.40" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="314.4" text-anchor="end" font-size="13" fill="#334155">8.96e+04</text>
+<line x1="92.00" y1="250.80" x2="860.00" y2="250.80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="254.8" text-anchor="end" font-size="13" fill="#334155">1.79e+05</text>
+<line x1="92.00" y1="191.20" x2="860.00" y2="191.20" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="195.2" text-anchor="end" font-size="13" fill="#334155">2.69e+05</text>
+<line x1="92.00" y1="131.60" x2="860.00" y2="131.60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="135.6" text-anchor="end" font-size="13" fill="#334155">3.58e+05</text>
+<line x1="92.00" y1="72.00" x2="860.00" y2="72.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="76.0" text-anchor="end" font-size="13" fill="#334155">4.48e+05</text>
+<line x1="92.00" y1="72.00" x2="92.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="92.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="92.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1</text>
+<line x1="284.00" y1="370.00" x2="284.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="284.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">10</text>
+<line x1="476.00" y1="370.00" x2="476.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="476.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">100</text>
+<line x1="668.00" y1="370.00" x2="668.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="668.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">500</text>
+<line x1="860.00" y1="370.00" x2="860.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="860.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1000</text>
+<text x="476.0" y="412.0" text-anchor="middle" font-size="14" fill="#334155">Connections</text>
+<circle cx="92.00" cy="250.67" r="4.5" fill="#2563eb"><title>blocking: 1.7943e+05</title></circle>
+<line x1="92.00" y1="250.67" x2="284.00" y2="253.66" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="284.00" cy="253.66" r="4.5" fill="#2563eb"><title>blocking: 1.7492e+05</title></circle>
+<line x1="284.00" y1="253.66" x2="476.00" y2="268.75" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="476.00" cy="268.75" r="4.5" fill="#2563eb"><title>blocking: 1.5225e+05</title></circle>
+<line x1="476.00" y1="268.75" x2="668.00" y2="302.42" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="668.00" cy="302.42" r="4.5" fill="#2563eb"><title>blocking: 1.0161e+05</title></circle>
+<line x1="668.00" y1="302.42" x2="860.00" y2="321.35" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="860.00" cy="321.35" r="4.5" fill="#2563eb"><title>blocking: 73150</title></circle>
+<line x1="92.00" y1="436.00" x2="112.00" y2="436.00" stroke="#2563eb" stroke-width="3"/>
+<text x="119.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">blocking</text>
+<circle cx="92.00" cy="267.11" r="4.5" fill="#c2410c"><title>single: 1.547e+05</title></circle>
+<line x1="92.00" y1="267.11" x2="284.00" y2="220.45" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="284.00" cy="220.45" r="4.5" fill="#c2410c"><title>single: 2.2486e+05</title></circle>
+<line x1="284.00" y1="220.45" x2="476.00" y2="107.31" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="476.00" cy="107.31" r="4.5" fill="#c2410c"><title>single: 3.9498e+05</title></circle>
+<line x1="476.00" y1="107.31" x2="668.00" y2="103.93" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="668.00" cy="103.93" r="4.5" fill="#c2410c"><title>single: 4.0006e+05</title></circle>
+<line x1="668.00" y1="103.93" x2="860.00" y2="113.30" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="860.00" cy="113.30" r="4.5" fill="#c2410c"><title>single: 3.8597e+05</title></circle>
+<line x1="352.00" y1="436.00" x2="372.00" y2="436.00" stroke="#c2410c" stroke-width="3"/>
+<text x="379.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">single</text>
+<circle cx="92.00" cy="354.95" r="4.5" fill="#15803d"><title>multi: 22632</title></circle>
+<line x1="92.00" y1="354.95" x2="284.00" y2="309.72" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="284.00" cy="309.72" r="4.5" fill="#15803d"><title>multi: 90640</title></circle>
+<line x1="284.00" y1="309.72" x2="476.00" y2="264.42" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="476.00" cy="264.42" r="4.5" fill="#15803d"><title>multi: 1.5876e+05</title></circle>
+<line x1="476.00" y1="264.42" x2="668.00" y2="275.06" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="668.00" cy="275.06" r="4.5" fill="#15803d"><title>multi: 1.4275e+05</title></circle>
+<line x1="668.00" y1="275.06" x2="860.00" y2="278.05" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="860.00" cy="278.05" r="4.5" fill="#15803d"><title>multi: 1.3825e+05</title></circle>
+<line x1="612.00" y1="436.00" x2="632.00" y2="436.00" stroke="#15803d" stroke-width="3"/>
+<text x="639.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">multi</text>
+</svg>

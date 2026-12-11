@@ -20,6 +20,7 @@ namespace rnp
         PONG = 0x02,
         ECHO = 0x03,
         UPPERCASE = 0x04,
+        BENCH_CPU = 0x05, // opt-in benchmark extension
         ERROR = 0xFF
     };
 
@@ -46,10 +47,10 @@ namespace rnp
 
     std::vector<std::uint8_t> encode(
         MessageType type,
-        const std::vector<std::uint8_t> &payload);
+        const std::vector<std::uint8_t> &payload, bool benchmark = false);
 
     DecodeResult try_decode(
         const std::vector<std::uint8_t> &buffer,
         Message &message,
-        std::size_t &consumed);
+        std::size_t &consumed, bool benchmark = false);
 }

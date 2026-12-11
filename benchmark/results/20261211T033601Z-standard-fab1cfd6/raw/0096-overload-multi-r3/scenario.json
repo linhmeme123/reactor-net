@@ -1,0 +1,503 @@
+{
+  "connections": 100,
+  "payload": 256,
+  "workers": 1,
+  "workload": "cpu",
+  "inflight": 2,
+  "queue": 1,
+  "cpu_rounds": 1000000,
+  "duration": 30,
+  "warmup": 0,
+  "timeout": 2000,
+  "experiment": "overload",
+  "architecture": "multi",
+  "repetition": 3,
+  "seed": 12347,
+  "path": "0096-overload-multi-r3",
+  "timestamp": "2026-12-11T04:31:30.301110+00:00",
+  "server_exit": 0,
+  "client_exit": 2,
+  "error": null,
+  "expected_failures": true,
+  "server_command": [
+    "/workspace/build-release/reactor-net-epoll",
+    "--port",
+    "0",
+    "--workers",
+    "1",
+    "--max-inflight",
+    "2",
+    "--queue-capacity",
+    "1",
+    "--max-connections",
+    "10000",
+    "--log-level",
+    "quiet",
+    "--metrics",
+    "/workspace/benchmark/results/20261211T033601Z-standard-fab1cfd6/raw/0096-overload-multi-r3/server.json",
+    "--benchmark-cpu-rounds",
+    "1000000"
+  ],
+  "client_command": [
+    "/workspace/build-release/benchmark_client",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "33879",
+    "--connections",
+    "100",
+    "--duration",
+    "30",
+    "--warmup",
+    "0",
+    "--payload-size",
+    "256",
+    "--type",
+    "cpu",
+    "--timeout",
+    "2000",
+    "--seed",
+    "12347",
+    "--cpu-rounds",
+    "1000000",
+    "--output",
+    "/workspace/benchmark/results/20261211T033601Z-standard-fab1cfd6/raw/0096-overload-multi-r3/client.json"
+  ],
+  "client": {
+    "schema_version": 1,
+    "connections": 100,
+    "payload_size": 256,
+    "type": "cpu",
+    "seed": 12347,
+    "requested_count": 0,
+    "requested_duration_s": 30,
+    "warmup_s": 0,
+    "timeout_ms": 2000,
+    "cpu_rounds": 1000000,
+    "exit_status": 2,
+    "warmup": {
+      "attempted": 0,
+      "successful": 0,
+      "failed": 0,
+      "timed_out": 0,
+      "invalid_responses": 0,
+      "connection_failures": 0,
+      "connected": 0,
+      "sent_bytes": 0,
+      "received_bytes": 0,
+      "duration_s": 0,
+      "start_monotonic_s": 0,
+      "end_monotonic_s": 0,
+      "throughput_rps": 0,
+      "network_mib_s": 0,
+      "error_rate": null,
+      "latency": {
+        "count": 0,
+        "min_ms": null,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p90_ms": null,
+        "p95_ms": null,
+        "p99_ms": null,
+        "max_ms": null
+      },
+      "by_type": {
+        "ping": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "echo": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "uppercase": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "cpu": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        }
+      }
+    },
+    "measurement": {
+      "attempted": 10453,
+      "successful": 10354,
+      "failed": 99,
+      "timed_out": 0,
+      "invalid_responses": 0,
+      "connection_failures": 0,
+      "connected": 100,
+      "sent_bytes": 2759592,
+      "received_bytes": 165664,
+      "duration_s": 30.000197014,
+      "start_monotonic_s": 6123.39291495,
+      "end_monotonic_s": 6153.39311205,
+      "throughput_rps": 345.131066812,
+      "network_mib_s": 0.0929907731876,
+      "error_rate": 0.00947096527313,
+      "latency": {
+        "count": 10354,
+        "min_ms": 2.864917,
+        "mean_ms": 4.93189197547,
+        "p50_ms": 5.767168,
+        "p90_ms": 5.89824,
+        "p95_ms": 6.029312,
+        "p99_ms": 6.422528,
+        "max_ms": 11.585334
+      },
+      "by_type": {
+        "ping": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "echo": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "uppercase": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "cpu": {
+          "attempted": 10453,
+          "failed": 99,
+          "timed_out": 0,
+          "latency": {
+            "count": 10354,
+            "min_ms": 2.864917,
+            "mean_ms": 4.93189197547,
+            "p50_ms": 5.767168,
+            "p90_ms": 5.89824,
+            "p95_ms": 6.029312,
+            "p99_ms": 6.422528,
+            "max_ms": 11.585334
+          }
+        }
+      }
+    }
+  },
+  "client_resources": {
+    "sample_count": 147,
+    "sample_span_s": 29.85100234699985,
+    "mean_rss_kib": 3264,
+    "peak_rss_kib": 3264,
+    "mean_threads": 1,
+    "peak_threads": 1,
+    "mean_fds": 4.700680272108843,
+    "peak_fds": 5,
+    "delta_user_s": 0.020000000000000004,
+    "delta_system_s": 0.05,
+    "delta_voluntary": 10303,
+    "delta_involuntary": 8666,
+    "cpu_percent": 0.23449798832981333
+  },
+  "recovery_exit": 0,
+  "recovery": {
+    "schema_version": 1,
+    "connections": 1,
+    "payload_size": 0,
+    "type": "ping",
+    "seed": 12347,
+    "requested_count": 0,
+    "requested_duration_s": 2,
+    "warmup_s": 0,
+    "timeout_ms": 2000,
+    "cpu_rounds": 1000000,
+    "exit_status": 0,
+    "warmup": {
+      "attempted": 0,
+      "successful": 0,
+      "failed": 0,
+      "timed_out": 0,
+      "invalid_responses": 0,
+      "connection_failures": 0,
+      "connected": 0,
+      "sent_bytes": 0,
+      "received_bytes": 0,
+      "duration_s": 0,
+      "start_monotonic_s": 0,
+      "end_monotonic_s": 0,
+      "throughput_rps": 0,
+      "network_mib_s": 0,
+      "error_rate": null,
+      "latency": {
+        "count": 0,
+        "min_ms": null,
+        "mean_ms": null,
+        "p50_ms": null,
+        "p90_ms": null,
+        "p95_ms": null,
+        "p99_ms": null,
+        "max_ms": null
+      },
+      "by_type": {
+        "ping": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "echo": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "uppercase": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "cpu": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        }
+      }
+    },
+    "measurement": {
+      "attempted": 44968,
+      "successful": 44968,
+      "failed": 0,
+      "timed_out": 0,
+      "invalid_responses": 0,
+      "connection_failures": 0,
+      "connected": 1,
+      "sent_bytes": 359744,
+      "received_bytes": 359744,
+      "duration_s": 2.000006292,
+      "start_monotonic_s": 6154.41307805,
+      "end_monotonic_s": 6156.41308451,
+      "throughput_rps": 22483.9292656,
+      "network_mib_s": 0.343077533959,
+      "error_rate": 0,
+      "latency": {
+        "count": 44968,
+        "min_ms": 0.029125,
+        "mean_ms": 0.0441415500801,
+        "p50_ms": 0.043008,
+        "p90_ms": 0.047104,
+        "p95_ms": 0.053248,
+        "p99_ms": 0.083968,
+        "max_ms": 0.361333
+      },
+      "by_type": {
+        "ping": {
+          "attempted": 44968,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 44968,
+            "min_ms": 0.029125,
+            "mean_ms": 0.0441415500801,
+            "p50_ms": 0.043008,
+            "p90_ms": 0.047104,
+            "p95_ms": 0.053248,
+            "p99_ms": 0.083968,
+            "max_ms": 0.361333
+          }
+        },
+        "echo": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "uppercase": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        },
+        "cpu": {
+          "attempted": 0,
+          "failed": 0,
+          "timed_out": 0,
+          "latency": {
+            "count": 0,
+            "min_ms": null,
+            "mean_ms": null,
+            "p50_ms": null,
+            "p90_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null
+          }
+        }
+      }
+    }
+  },
+  "server_resources": {
+    "sample_count": 148,
+    "sample_span_s": 29.81386313799976,
+    "mean_rss_kib": 3728,
+    "peak_rss_kib": 3728,
+    "mean_threads": 2,
+    "peak_threads": 2,
+    "mean_fds": 7.702702702702703,
+    "peak_fds": 8,
+    "delta_user_s": 29.709999999999997,
+    "delta_system_s": 0.16,
+    "delta_voluntary": 22019,
+    "delta_involuntary": 1705,
+    "cpu_percent": 100.1882911373826
+  },
+  "server_metrics": {
+    "accepted": 101,
+    "closed": 101,
+    "active": 0,
+    "peak_connections": 60,
+    "rejected_connections": 0,
+    "bytes_received": 3119336,
+    "bytes_sent": 525408,
+    "submitted": 55322,
+    "completed": 55322,
+    "rejected": 99,
+    "inflight": 0,
+    "peak_inflight": 2,
+    "peak_task_queue": 1,
+    "peak_completion_queue": 2,
+    "stale": 0,
+    "discarded_on_shutdown": 0,
+    "pending_responses_on_shutdown": 0,
+    "task_queue_depth": 0,
+    "completion_queue_depth": 0,
+    "protocol_errors": 0,
+    "socket_errors": 0
+  },
+  "acceptable": true
+}

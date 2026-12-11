@@ -9,7 +9,7 @@ namespace rnp
 {
     namespace
     {
-        bool is_valid_type(MessageType type)
+        bool is_valid_type(MessageType type, bool benchmark)
         {
             switch (type)
             {
@@ -19,6 +19,8 @@ namespace rnp
             case MessageType::UPPERCASE:
             case MessageType::ERROR:
                 return true;
+            case MessageType::BENCH_CPU:
+                return benchmark;
 
             default:
                 return false;
@@ -28,10 +30,10 @@ namespace rnp
 
     std::vector<std::uint8_t> encode(
         MessageType type,
-        const std::vector<std::uint8_t> &payload)
+        const std::vector<std::uint8_t> &payload, bool benchmark)
     {
         // 1. Validate message
-        if (!is_valid_type(type))
+        if (!is_valid_type(type, benchmark))
         {
             throw std::invalid_argument(
                 "Invalid message type");
@@ -83,7 +85,7 @@ namespace rnp
     DecodeResult try_decode(
         const std::vector<std::uint8_t> &buffer,
         Message &message,
-        std::size_t &consumed)
+        std::size_t &consumed, bool benchmark)
     {
         consumed = 0;
 
@@ -124,7 +126,7 @@ namespace rnp
         // 5. Validate header
         if (header.magic != MAGIC ||
             header.version != VERSION ||
-            !is_valid_type(header.type) ||
+            !is_valid_type(header.type, benchmark) ||
             header.payload_length > MAX_PAYLOAD_SIZE)
         {
             return DecodeResult::Invalid;

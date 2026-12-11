@@ -1,0 +1,1 @@
+{"connections":[1,10,100,500,1000],"payloads":[64,256,1024,4096,16384,65536],"workers":[1,2,4,8],"duration":30,"warmup":5,"repetitions":3,"fixed_connections":100,"fixed_payload":256,"cpu_rounds":100000,"soak_seconds":0}

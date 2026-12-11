@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial,sans-serif">
+<rect width="900" height="540" fill="white"/>
+<text x="30.0" y="34.0" text-anchor="start" font-size="24" fill="#0f172a">CPU workload throughput vs workers</text>
+<text x="30.0" y="53.0" text-anchor="start" font-size="12" fill="#334155">Median across acceptable runs · categorical x spacing · missing data omitted</text>
+<text x="92.0" y="63.0" text-anchor="start" font-size="13" fill="#334155">Successful req/s</text>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="374.0" text-anchor="end" font-size="13" fill="#334155">0</text>
+<line x1="92.00" y1="310.40" x2="860.00" y2="310.40" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="314.4" text-anchor="end" font-size="13" fill="#334155">4.23e+03</text>
+<line x1="92.00" y1="250.80" x2="860.00" y2="250.80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="254.8" text-anchor="end" font-size="13" fill="#334155">8.46e+03</text>
+<line x1="92.00" y1="191.20" x2="860.00" y2="191.20" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="195.2" text-anchor="end" font-size="13" fill="#334155">1.27e+04</text>
+<line x1="92.00" y1="131.60" x2="860.00" y2="131.60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="135.6" text-anchor="end" font-size="13" fill="#334155">1.69e+04</text>
+<line x1="92.00" y1="72.00" x2="860.00" y2="72.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="76.0" text-anchor="end" font-size="13" fill="#334155">2.12e+04</text>
+<line x1="92.00" y1="72.00" x2="92.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="92.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="92.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1</text>
+<line x1="348.00" y1="370.00" x2="348.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="348.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">2</text>
+<line x1="604.00" y1="370.00" x2="604.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="604.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">4</text>
+<line x1="860.00" y1="370.00" x2="860.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="860.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">8</text>
+<text x="476.0" y="412.0" text-anchor="middle" font-size="14" fill="#334155">Workers</text>
+<circle cx="92.00" cy="322.12" r="4.5" fill="#2563eb"><title>multi: 3398.5</title></circle>
+<line x1="92.00" y1="322.12" x2="348.00" y2="277.43" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="348.00" cy="277.43" r="4.5" fill="#2563eb"><title>multi: 6571.3</title></circle>
+<line x1="348.00" y1="277.43" x2="604.00" y2="194.04" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="604.00" cy="194.04" r="4.5" fill="#2563eb"><title>multi: 12491</title></circle>
+<line x1="604.00" y1="194.04" x2="860.00" y2="103.93" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="860.00" cy="103.93" r="4.5" fill="#2563eb"><title>multi: 18887</title></circle>
+<line x1="92.00" y1="436.00" x2="112.00" y2="436.00" stroke="#2563eb" stroke-width="3"/>
+<text x="119.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">multi</text>
+</svg>

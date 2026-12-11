@@ -11,3 +11,14 @@ reactor-net
 .DS_Store
 .vscode/
 .idea/
+
+# Milestone 5 (retain CSV/JSON/SVG/Markdown run artifacts)
+/build-*/
+/benchmark/validation/*.log
+/benchmark/results/**/*.log
+/benchmark/results/**/perf.data*
+# Archives duplicate the versioned benchmark artifacts.
+/benchmark/results/**/*.zip
+__pycache__/
+*.pyc
+/benchmark/results/**/*.tmp

@@ -47,7 +47,7 @@ int main()
     std::promise<void> release;
     auto gate = release.get_future();
 
-    ThreadPool bounded_pool(1, 1);
+    ThreadPool bounded_pool(1, 1, true);
 
     if (!bounded_pool.submit([&]()
                              {
@@ -63,7 +63,7 @@ int main()
     release.set_value();
     bounded_pool.shutdown();
 
-    if (!accepted || !rejected)
+    if (!accepted || !rejected || bounded_pool.peak_depth()!=1)
         return 1;
 
     std::cout << "PASS: Thread pool tests\n";

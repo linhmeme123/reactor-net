@@ -1,0 +1,112 @@
+[
+  {
+    "t": 3913.357969532,
+    "user_s": 0.0,
+    "system_s": 0.0,
+    "rss_kib": 792,
+    "threads": 1,
+    "fds": 3,
+    "voluntary": 5,
+    "involuntary": 0
+  },
+  {
+    "t": 3913.563208407,
+    "user_s": 0.0,
+    "system_s": 0.01,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 3953,
+    "involuntary": 1953
+  },
+  {
+    "t": 3913.766835449,
+    "user_s": 0.01,
+    "system_s": 0.03,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 8640,
+    "involuntary": 4283
+  },
+  {
+    "t": 3913.967175115,
+    "user_s": 0.02,
+    "system_s": 0.05,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 13207,
+    "involuntary": 6544
+  },
+  {
+    "t": 3914.168774657,
+    "user_s": 0.02,
+    "system_s": 0.07,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 17863,
+    "involuntary": 8848
+  },
+  {
+    "t": 3914.370447241,
+    "user_s": 0.03,
+    "system_s": 0.08,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 22555,
+    "involuntary": 11177
+  },
+  {
+    "t": 3914.573663241,
+    "user_s": 0.03,
+    "system_s": 0.1,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 27286,
+    "involuntary": 13517
+  },
+  {
+    "t": 3914.779196991,
+    "user_s": 0.04,
+    "system_s": 0.12,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 32034,
+    "involuntary": 15868
+  },
+  {
+    "t": 3914.980824533,
+    "user_s": 0.05,
+    "system_s": 0.14,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 36673,
+    "involuntary": 18164
+  },
+  {
+    "t": 3915.186315866,
+    "user_s": 0.06,
+    "system_s": 0.15,
+    "rss_kib": 3240,
+    "threads": 1,
+    "fds": 4,
+    "voluntary": 41341,
+    "involuntary": 20488
+  },
+  {
+    "t": 3915.389536449,
+    "user_s": 0.06,
+    "system_s": 0.17,
+    "rss_kib": null,
+    "threads": 1,
+    "fds": 0,
+    "voluntary": 45337,
+    "involuntary": 22468
+  }
+]

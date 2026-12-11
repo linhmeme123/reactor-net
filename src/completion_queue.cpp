@@ -1,4 +1,5 @@
 #include "completion_queue.hpp"
+#include <algorithm>
 
 #include <sys/eventfd.h>
 #include <unistd.h>
@@ -8,7 +9,7 @@
 #include <exception>
 #include <system_error>
 
-CompletionQueue::CompletionQueue()
+CompletionQueue::CompletionQueue(bool metrics) : metrics_(metrics)
 {
     notify_fd_ = eventfd(
         0,
@@ -43,6 +44,7 @@ void CompletionQueue::push(
         std::lock_guard<std::mutex> lock(mutex_);
 
         completions_.push(std::move(completion));
+        if (metrics_) peak_ = std::max(peak_, completions_.size());
     }
 
     // Notify Reactor
@@ -106,4 +108,9 @@ std::queue<Completion> CompletionQueue::take_all()
     }
 
     return result;
+}
+std::size_t CompletionQueue::peak_depth()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
+    return peak_;
 }

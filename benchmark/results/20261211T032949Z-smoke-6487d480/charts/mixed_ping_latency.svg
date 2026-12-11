@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial,sans-serif">
+<rect width="900" height="540" fill="white"/>
+<text x="30.0" y="34.0" text-anchor="start" font-size="24" fill="#0f172a">PING P95: alone vs with CPU requests</text>
+<text x="30.0" y="53.0" text-anchor="start" font-size="12" fill="#334155">Median across acceptable runs · categorical x spacing · missing data omitted</text>
+<text x="92.0" y="63.0" text-anchor="start" font-size="13" fill="#334155">Milliseconds</text>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="374.0" text-anchor="end" font-size="13" fill="#334155">0</text>
+<line x1="92.00" y1="310.40" x2="860.00" y2="310.40" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="314.4" text-anchor="end" font-size="13" fill="#334155">0.404</text>
+<line x1="92.00" y1="250.80" x2="860.00" y2="250.80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="254.8" text-anchor="end" font-size="13" fill="#334155">0.807</text>
+<line x1="92.00" y1="191.20" x2="860.00" y2="191.20" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="195.2" text-anchor="end" font-size="13" fill="#334155">1.21</text>
+<line x1="92.00" y1="131.60" x2="860.00" y2="131.60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="135.6" text-anchor="end" font-size="13" fill="#334155">1.61</text>
+<line x1="92.00" y1="72.00" x2="860.00" y2="72.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="76.0" text-anchor="end" font-size="13" fill="#334155">2.02</text>
+<line x1="92.00" y1="72.00" x2="92.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="92.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="92.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">mixed</text>
+<line x1="860.00" y1="370.00" x2="860.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="860.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">ping</text>
+<text x="476.0" y="412.0" text-anchor="middle" font-size="14" fill="#334155">Workload</text>
+<circle cx="92.00" cy="368.89" r="4.5" fill="#2563eb"><title>blocking: 0.007552</title></circle>
+<line x1="92.00" y1="368.89" x2="860.00" y2="369.17" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="860.00" cy="369.17" r="4.5" fill="#2563eb"><title>blocking: 0.005632</title></circle>
+<line x1="92.00" y1="436.00" x2="112.00" y2="436.00" stroke="#2563eb" stroke-width="3"/>
+<text x="119.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">blocking</text>
+<circle cx="92.00" cy="103.93" r="4.5" fill="#c2410c"><title>single: 1.8022</title></circle>
+<line x1="92.00" y1="103.93" x2="860.00" y2="361.99" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="860.00" cy="361.99" r="4.5" fill="#c2410c"><title>single: 0.054272</title></circle>
+<line x1="352.00" y1="436.00" x2="372.00" y2="436.00" stroke="#c2410c" stroke-width="3"/>
+<text x="379.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">single</text>
+<circle cx="92.00" cy="310.74" r="4.5" fill="#15803d"><title>multi: 0.40141</title></circle>
+<line x1="92.00" y1="310.74" x2="860.00" y2="336.14" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="860.00" cy="336.14" r="4.5" fill="#15803d"><title>multi: 0.22938</title></circle>
+<line x1="612.00" y1="436.00" x2="632.00" y2="436.00" stroke="#15803d" stroke-width="3"/>
+<text x="639.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">multi</text>
+</svg>

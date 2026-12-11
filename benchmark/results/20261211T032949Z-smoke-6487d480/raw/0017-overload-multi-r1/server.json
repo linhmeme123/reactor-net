@@ -1,0 +1,23 @@
+{
+  "accepted": 11,
+  "closed": 11,
+  "active": 0,
+  "peak_connections": 4,
+  "rejected_connections": 0,
+  "bytes_received": 368752,
+  "bytes_sent": 332224,
+  "submitted": 40886,
+  "completed": 40886,
+  "rejected": 8,
+  "inflight": 0,
+  "peak_inflight": 2,
+  "peak_task_queue": 1,
+  "peak_completion_queue": 1,
+  "stale": 0,
+  "discarded_on_shutdown": 0,
+  "pending_responses_on_shutdown": 0,
+  "task_queue_depth": 0,
+  "completion_queue_depth": 0,
+  "protocol_errors": 0,
+  "socket_errors": 0
+}

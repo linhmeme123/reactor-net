@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial,sans-serif">
+<rect width="900" height="540" fill="white"/>
+<text x="30.0" y="34.0" text-anchor="start" font-size="24" fill="#0f172a">ECHO throughput vs payload size</text>
+<text x="30.0" y="53.0" text-anchor="start" font-size="12" fill="#334155">Median across acceptable runs · categorical x spacing · missing data omitted</text>
+<text x="92.0" y="63.0" text-anchor="start" font-size="13" fill="#334155">Successful req/s</text>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="374.0" text-anchor="end" font-size="13" fill="#334155">0</text>
+<line x1="92.00" y1="310.40" x2="860.00" y2="310.40" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="314.4" text-anchor="end" font-size="13" fill="#334155">3.69e+04</text>
+<line x1="92.00" y1="250.80" x2="860.00" y2="250.80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="254.8" text-anchor="end" font-size="13" fill="#334155">7.39e+04</text>
+<line x1="92.00" y1="191.20" x2="860.00" y2="191.20" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="195.2" text-anchor="end" font-size="13" fill="#334155">1.11e+05</text>
+<line x1="92.00" y1="131.60" x2="860.00" y2="131.60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="135.6" text-anchor="end" font-size="13" fill="#334155">1.48e+05</text>
+<line x1="92.00" y1="72.00" x2="860.00" y2="72.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="76.0" text-anchor="end" font-size="13" fill="#334155">1.85e+05</text>
+<line x1="92.00" y1="72.00" x2="92.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="92.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="92.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">64</text>
+<line x1="245.60" y1="370.00" x2="245.60" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="245.6" y="390.0" text-anchor="middle" font-size="13" fill="#334155">256</text>
+<line x1="399.20" y1="370.00" x2="399.20" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="399.2" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1024</text>
+<line x1="552.80" y1="370.00" x2="552.80" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="552.8" y="390.0" text-anchor="middle" font-size="13" fill="#334155">4096</text>
+<line x1="706.40" y1="370.00" x2="706.40" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="706.4" y="390.0" text-anchor="middle" font-size="13" fill="#334155">16384</text>
+<line x1="860.00" y1="370.00" x2="860.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="860.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">65536</text>
+<text x="476.0" y="412.0" text-anchor="middle" font-size="14" fill="#334155">Payload</text>
+<circle cx="92.00" cy="103.93" r="4.5" fill="#2563eb"><title>multi: 1.6492e+05</title></circle>
+<line x1="92.00" y1="103.93" x2="245.60" y2="115.60" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="245.60" cy="115.60" r="4.5" fill="#2563eb"><title>multi: 1.5769e+05</title></circle>
+<line x1="245.60" y1="115.60" x2="399.20" y2="164.05" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="399.20" cy="164.05" r="4.5" fill="#2563eb"><title>multi: 1.2766e+05</title></circle>
+<line x1="399.20" y1="164.05" x2="552.80" y2="224.68" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="552.80" cy="224.68" r="4.5" fill="#2563eb"><title>multi: 90073</title></circle>
+<line x1="552.80" y1="224.68" x2="706.40" y2="304.86" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="706.40" cy="304.86" r="4.5" fill="#2563eb"><title>multi: 40379</title></circle>
+<line x1="706.40" y1="304.86" x2="860.00" y2="348.29" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="860.00" cy="348.29" r="4.5" fill="#2563eb"><title>multi: 13456</title></circle>
+<line x1="92.00" y1="436.00" x2="112.00" y2="436.00" stroke="#2563eb" stroke-width="3"/>
+<text x="119.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">multi</text>
+</svg>

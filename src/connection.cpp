@@ -1,21 +1,25 @@
 #include "connection.hpp"
-#include "message_handler.hpp"
-#include "net_utils.hpp"
 
 #include <cerrno>
 #include <iostream>
+#include <utility>
 
 #include <sys/socket.h>
 
-Connection::Connection(int fd) : fd_(fd)
+Connection::Connection(int fd, bool benchmark, ServerMetrics* metrics)
+    : fd_(fd), benchmark_(benchmark), metrics_(metrics)
 {
-    input_buffer_.reserve(BUFFER_SIZE); // cấp trước dung lượng để có thể chứa ít nhất 4096 phần tử
+    input_buffer_.reserve(BUFFER_SIZE);
     output_buffer_.reserve(BUFFER_SIZE);
 }
 
 int Connection::fd() const
 {
     return fd_;
+}
+
+ConnectionState Connection::state() const noexcept {
+    return state_;
 }
 
 bool Connection::has_pending_output() const noexcept
@@ -25,111 +29,136 @@ bool Connection::has_pending_output() const noexcept
 
 bool Connection::handle_read()
 {
-    if (has_pending_output())
-        return true;
+    if (state_ != ConnectionState::READING)
+        return false;
 
     std::uint8_t buffer[BUFFER_SIZE];
 
-    ssize_t n = recv(fd_, buffer, sizeof(buffer), 0);
+    ssize_t n = recv(
+        fd_,
+        buffer,
+        sizeof(buffer),
+        0);
 
     if (n > 0)
     {
-        constexpr std::size_t MAX_INPUT_BUFFER = rnp::HEADER_SIZE + rnp::MAX_PAYLOAD_SIZE + BUFFER_SIZE;
-        if (input_buffer_.size() + static_cast<std::size_t>(n) > MAX_INPUT_BUFFER)
-        {
-            std::cerr << "Input buffer limit exceeded\n";
+        if (metrics_) metrics_->bytes_received += static_cast<std::size_t>(n);
+        if (input_buffer_.size() + static_cast<std::size_t>(n) > MAX_INPUT_BUFFER) {
+            if (metrics_) ++metrics_->protocol_errors;
             return false;
         }
-
         input_buffer_.insert(input_buffer_.end(), buffer, buffer + n);
-        return process_messages();
+        return true;
     }
 
-    if (n == 0)
-    {
-        if (!input_buffer_.empty())
-            std::cerr << "Incomplete message at EOF\n";
+    if (n == 0) {
+        if (!input_buffer_.empty()) {
+            if (metrics_) ++metrics_->protocol_errors;
+        }
         return false;
     }
 
     if (errno == EAGAIN || errno == EWOULDBLOCK || errno == EINTR)
-        return true;
+    {
+        return true; // khác với return process_messages: connection chỉ nhận và lưu dữ liệu, reactorServer sẽ điều phối bước decode và đưa request cho worker
+    }
 
+    if (metrics_) ++metrics_->socket_errors;
     return false;
 }
 
 bool Connection::handle_write()
 {
-    if(!has_pending_output()) return true;
-    ssize_t n = send(fd_, output_buffer_.data() + write_offset_, output_buffer_.size() - write_offset_, MSG_NOSIGNAL);
+    if (state_ != ConnectionState::WRITING || !has_pending_output())
+    {
+        return false;
+    }
+
+    ssize_t n = send(
+        fd_,
+        output_buffer_.data() + write_offset_,
+        output_buffer_.size() - write_offset_,
+        MSG_NOSIGNAL);
 
     if (n > 0)
     {
+        if (metrics_) metrics_->bytes_sent += static_cast<std::size_t>(n);
         write_offset_ += static_cast<std::size_t>(n);
-        std::cout << "[FD " << fd_ << "] Sent " << n << " bytes\n";
 
         if (write_offset_ == output_buffer_.size())
         {
             output_buffer_.clear();
             write_offset_ = 0;
-
-            return process_messages();
+            state_ = ConnectionState::READING;
         }
 
         return true;
     }
 
-    if (n == -1 && (errno == EAGAIN || errno == EWOULDBLOCK || errno == EINTR))
+    if (n == -1 &&
+        (errno == EAGAIN ||
+         errno == EWOULDBLOCK ||
+         errno == EINTR))
+    {
         return true;
+    }
 
+    if (metrics_) ++metrics_->socket_errors;
     return false;
 }
 
-bool Connection::process_messages()
+// được reactor thread gọi khi nhận completion
+rnp::DecodeResult Connection::take_request(
+    rnp::Message &message)
 {
-    if (has_pending_output())
-        return true;
+    if (state_ != ConnectionState::READING)
+    {
+        return rnp::DecodeResult::Invalid;
+    }
 
-    rnp::Message message{};
     std::size_t consumed = 0;
 
     auto result = rnp::try_decode(
         input_buffer_,
         message,
-        consumed);
+        consumed, benchmark_);
 
-    if (result == rnp::DecodeResult::NeedMore)
+    if (result != rnp::DecodeResult::Complete)
     {
-        return true;
-    }
-
-    if (result == rnp::DecodeResult::Invalid)
-    {
-        std::cerr << "[FD " << fd_
-                  << "] Invalid protocol message\n";
-
-        return false;
+        return result;
     }
 
     if (consumed == 0 ||
         consumed > input_buffer_.size())
     {
-        return false;
+        return rnp::DecodeResult::Invalid;
     }
 
-    // Remove the decoded message from input buffer
     input_buffer_.erase(
         input_buffer_.begin(),
         input_buffer_.begin() + consumed);
 
-    auto response = rnp::handle_message(message);
-    if (!response)
+    state_ = ConnectionState::PROCESSING;
+
+    return rnp::DecodeResult::Complete;
+}
+
+bool Connection::set_response(
+    std::vector<std::uint8_t> response)
+{
+    if (state_ != ConnectionState::PROCESSING ||
+        response.size() < rnp::HEADER_SIZE ||
+        response.size() >
+            rnp::HEADER_SIZE + rnp::MAX_PAYLOAD_SIZE)
     {
-        std::cerr << "[FD " << fd_ << "] Unsupported request or invalid payload\n";
         return false;
     }
 
-    output_buffer_ = rnp::encode(response->header.type, response->payload);
+    output_buffer_ = std::move(response);
+
     write_offset_ = 0;
+
+    state_ = ConnectionState::WRITING;
+
     return true;
 }

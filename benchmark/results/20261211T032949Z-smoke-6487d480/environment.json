@@ -1,0 +1,232 @@
+{
+  "timestamp": "2026-12-11T03:29:49.689122+00:00",
+  "git_commit": "f7a8ad7f89d63e9d189469f96b6e99856c727462",
+  "git_dirty": true,
+  "source_sha256": "a5989da6a99776581ace541a97fbcb1019bed25fb13d01857dbe952842ac5f25",
+  "architecture": "aarch64",
+  "os": "Linux-6.12.76-linuxkit-aarch64-with-glibc2.39",
+  "kernel": "6.12.76-linuxkit",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+  "cpu_count": 8,
+  "available_cpu_count": 8,
+  "cpu_limit": "max 100000",
+  "memory_limit": "max",
+  "cpu_quota_v1": null,
+  "cpu_period_v1": null,
+  "memory_limit_v1": null,
+  "meminfo": "MemTotal:        8126756 kB\nMemFree:         5728752 kB\nMemAvailable:    6648980 kB\nBuffers:           44916 kB\nCached:           984488 kB\nSwapCached:            0 kB\nActive:          1453524 kB\nInactive:         670348 kB\nActive(anon):    1095056 kB\nInactive(anon):        0 kB\nActive(file):     358468 kB\nInactive(file):   670348 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:       1048572 kB\nSwapFree:        1048572 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               920 kB\nWriteback:             0 kB\nAnonPages:       1052340 kB\nMapped:           329284 kB\nShmem:               596 kB\nKReclaimable:      76688 kB\nSlab:             124800 kB\nSReclaimable:      76688 kB\nSUnreclaim:        48112 kB\nKernelStack:        6832 kB\nPageTables:        15012 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     5111948 kB\nCommitted_AS:    2637392 kB\nVmallocTotal:   135288315904 kB\nVmallocUsed:        5336 kB\nVmallocChunk:          0 kB\nPercpu:             2112 kB\nAnonHugePages:    335872 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB",
+  "cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0\n\nprocessor\t: 7\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint\nCPU implementer\t: 0x61\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0x000\nCPU revision\t: 0",
+  "cpu_identity": [
+    "CPU architecture: 8",
+    "CPU implementer\t: 0x61",
+    "CPU part\t: 0x000",
+    "CPU revision\t: 0",
+    "CPU variant\t: 0x0"
+  ],
+  "somaxconn": "4096",
+  "local_port_range": "32768\t60999",
+  "cgroup": "0::/",
+  "docker": true,
+  "fd_limit": [
+    1048576,
+    1048576
+  ],
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "cmake": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_DEBUG": "-g",
+    "CMAKE_CXX_FLAGS_MINSIZEREL": "-Os -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g -DNDEBUG",
+    "REACTORNET_SANITIZER": "",
+    "CMAKE_CXX_FLAGS-ADVANCED": "1",
+    "CMAKE_CXX_FLAGS_DEBUG-ADVANCED": "1",
+    "CMAKE_CXX_FLAGS_MINSIZEREL-ADVANCED": "1",
+    "CMAKE_CXX_FLAGS_RELEASE-ADVANCED": "1",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED": "1"
+  },
+  "compile_commands": [
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/rnp_core.dir/src/protocol.cpp.o -c /workspace/src/protocol.cpp",
+      "file": "/workspace/src/protocol.cpp",
+      "output": "CMakeFiles/rnp_core.dir/src/protocol.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/rnp_core.dir/src/message_handler.cpp.o -c /workspace/src/message_handler.cpp",
+      "file": "/workspace/src/message_handler.cpp",
+      "output": "CMakeFiles/rnp_core.dir/src/message_handler.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/rnp_core.dir/src/net_utils.cpp.o -c /workspace/src/net_utils.cpp",
+      "file": "/workspace/src/net_utils.cpp",
+      "output": "CMakeFiles/rnp_core.dir/src/net_utils.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/rnp_core.dir/src/server_config.cpp.o -c /workspace/src/server_config.cpp",
+      "file": "/workspace/src/server_config.cpp",
+      "output": "CMakeFiles/rnp_core.dir/src/server_config.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/rnp_core.dir/src/server_metrics.cpp.o -c /workspace/src/server_metrics.cpp",
+      "file": "/workspace/src/server_metrics.cpp",
+      "output": "CMakeFiles/rnp_core.dir/src/server_metrics.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor_core.dir/src/reactor_server.cpp.o -c /workspace/src/reactor_server.cpp",
+      "file": "/workspace/src/reactor_server.cpp",
+      "output": "CMakeFiles/reactor_core.dir/src/reactor_server.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor_core.dir/src/connection.cpp.o -c /workspace/src/connection.cpp",
+      "file": "/workspace/src/connection.cpp",
+      "output": "CMakeFiles/reactor_core.dir/src/connection.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor_core.dir/src/thread_pool.cpp.o -c /workspace/src/thread_pool.cpp",
+      "file": "/workspace/src/thread_pool.cpp",
+      "output": "CMakeFiles/reactor_core.dir/src/thread_pool.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor_core.dir/src/completion_queue.cpp.o -c /workspace/src/completion_queue.cpp",
+      "file": "/workspace/src/completion_queue.cpp",
+      "output": "CMakeFiles/reactor_core.dir/src/completion_queue.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor-net.dir/src/main.cpp.o -c /workspace/src/main.cpp",
+      "file": "/workspace/src/main.cpp",
+      "output": "CMakeFiles/reactor-net.dir/src/main.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor-net-epoll.dir/src/main.cpp.o -c /workspace/src/main.cpp",
+      "file": "/workspace/src/main.cpp",
+      "output": "CMakeFiles/reactor-net-epoll.dir/src/main.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++ -DREACTORNET_SINGLE -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor-net-single.dir/src/main.cpp.o -c /workspace/src/main.cpp",
+      "file": "/workspace/src/main.cpp",
+      "output": "CMakeFiles/reactor-net-single.dir/src/main.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor-net-blocking.dir/src/blocking_rnp_main.cpp.o -c /workspace/src/blocking_rnp_main.cpp",
+      "file": "/workspace/src/blocking_rnp_main.cpp",
+      "output": "CMakeFiles/reactor-net-blocking.dir/src/blocking_rnp_main.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/reactor-net-raw-echo.dir/src/blocking_echo_main.cpp.o -c /workspace/src/blocking_echo_main.cpp",
+      "file": "/workspace/src/blocking_echo_main.cpp",
+      "output": "CMakeFiles/reactor-net-raw-echo.dir/src/blocking_echo_main.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/benchmark -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark_core.dir/benchmark/benchmark_config.cpp.o -c /workspace/benchmark/benchmark_config.cpp",
+      "file": "/workspace/benchmark/benchmark_config.cpp",
+      "output": "CMakeFiles/benchmark_core.dir/benchmark/benchmark_config.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/benchmark -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark_core.dir/benchmark/benchmark_metrics.cpp.o -c /workspace/benchmark/benchmark_metrics.cpp",
+      "file": "/workspace/benchmark/benchmark_metrics.cpp",
+      "output": "CMakeFiles/benchmark_core.dir/benchmark/benchmark_metrics.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/benchmark -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark_client.dir/benchmark/benchmark_client.cpp.o -c /workspace/benchmark/benchmark_client.cpp",
+      "file": "/workspace/benchmark/benchmark_client.cpp",
+      "output": "CMakeFiles/benchmark_client.dir/benchmark/benchmark_client.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/echo_client.dir/client/echo_client.cpp.o -c /workspace/client/echo_client.cpp",
+      "file": "/workspace/client/echo_client.cpp",
+      "output": "CMakeFiles/echo_client.dir/client/echo_client.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/protocol_client.dir/client/protocol_client.cpp.o -c /workspace/client/protocol_client.cpp",
+      "file": "/workspace/client/protocol_client.cpp",
+      "output": "CMakeFiles/protocol_client.dir/client/protocol_client.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_protocol.dir/tests/test_protocol.cpp.o -c /workspace/tests/test_protocol.cpp",
+      "file": "/workspace/tests/test_protocol.cpp",
+      "output": "CMakeFiles/test_protocol.dir/tests/test_protocol.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_message_handler.dir/tests/test_message_handler.cpp.o -c /workspace/tests/test_message_handler.cpp",
+      "file": "/workspace/tests/test_message_handler.cpp",
+      "output": "CMakeFiles/test_message_handler.dir/tests/test_message_handler.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_connection_protocol.dir/tests/test_connection_protocol.cpp.o -c /workspace/tests/test_connection_protocol.cpp",
+      "file": "/workspace/tests/test_connection_protocol.cpp",
+      "output": "CMakeFiles/test_connection_protocol.dir/tests/test_connection_protocol.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_thread_pool.dir/tests/test_thread_pool.cpp.o -c /workspace/tests/test_thread_pool.cpp",
+      "file": "/workspace/tests/test_thread_pool.cpp",
+      "output": "CMakeFiles/test_thread_pool.dir/tests/test_thread_pool.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_completion_queue.dir/tests/test_completion_queue.cpp.o -c /workspace/tests/test_completion_queue.cpp",
+      "file": "/workspace/tests/test_completion_queue.cpp",
+      "output": "CMakeFiles/test_completion_queue.dir/tests/test_completion_queue.cpp.o"
+    },
+    {
+      "directory": "/workspace/build-release",
+      "command": "/usr/bin/c++  -I/workspace/benchmark -I/workspace/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic -UNDEBUG -o CMakeFiles/test_benchmark_units.dir/tests/test_benchmark_units.cpp.o -c /workspace/tests/test_benchmark_units.cpp",
+      "file": "/workspace/tests/test_benchmark_units.cpp",
+      "output": "CMakeFiles/test_benchmark_units.dir/tests/test_benchmark_units.cpp.o"
+    }
+  ],
+  "profile": {
+    "connections": [
+      1,
+      10
+    ],
+    "payloads": [
+      64,
+      256
+    ],
+    "workers": [
+      1,
+      2
+    ],
+    "duration": 2,
+    "warmup": 1,
+    "repetitions": 1,
+    "fixed_connections": 10,
+    "fixed_payload": 64,
+    "cpu_rounds": 100000,
+    "soak_seconds": 0
+  },
+  "profiling_tools": {
+    "perf": null,
+    "pidstat": null,
+    "strace": null,
+    "top": "/usr/bin/top"
+  },
+  "effective_cpu_count": 8,
+  "selected_experiment": null,
+  "seed": 12345
+}

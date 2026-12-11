@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial,sans-serif">
+<rect width="900" height="540" fill="white"/>
+<text x="30.0" y="34.0" text-anchor="start" font-size="24" fill="#0f172a">Server CPU vs concurrent connections</text>
+<text x="30.0" y="53.0" text-anchor="start" font-size="12" fill="#334155">Median across acceptable runs · categorical x spacing · missing data omitted</text>
+<text x="92.0" y="63.0" text-anchor="start" font-size="13" fill="#334155">CPU % (100% = one core)</text>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="374.0" text-anchor="end" font-size="13" fill="#334155">0</text>
+<line x1="92.00" y1="310.40" x2="860.00" y2="310.40" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="314.4" text-anchor="end" font-size="13" fill="#334155">22.4</text>
+<line x1="92.00" y1="250.80" x2="860.00" y2="250.80" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="254.8" text-anchor="end" font-size="13" fill="#334155">44.9</text>
+<line x1="92.00" y1="191.20" x2="860.00" y2="191.20" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="195.2" text-anchor="end" font-size="13" fill="#334155">67.3</text>
+<line x1="92.00" y1="131.60" x2="860.00" y2="131.60" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="135.6" text-anchor="end" font-size="13" fill="#334155">89.8</text>
+<line x1="92.00" y1="72.00" x2="860.00" y2="72.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="82.0" y="76.0" text-anchor="end" font-size="13" fill="#334155">112</text>
+<line x1="92.00" y1="72.00" x2="92.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="860.00" y2="370.00" stroke="#64748b" stroke-width="1"/>
+<line x1="92.00" y1="370.00" x2="92.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="92.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1</text>
+<line x1="284.00" y1="370.00" x2="284.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="284.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">10</text>
+<line x1="476.00" y1="370.00" x2="476.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="476.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">100</text>
+<line x1="668.00" y1="370.00" x2="668.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="668.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">500</text>
+<line x1="860.00" y1="370.00" x2="860.00" y2="375.00" stroke="#64748b" stroke-width="1"/>
+<text x="860.0" y="390.0" text-anchor="middle" font-size="13" fill="#334155">1000</text>
+<text x="476.0" y="412.0" text-anchor="middle" font-size="14" fill="#334155">Connections</text>
+<circle cx="92.00" cy="238.00" r="4.5" fill="#2563eb"><title>blocking: 49.715</title></circle>
+<line x1="92.00" y1="238.00" x2="284.00" y2="238.44" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="284.00" cy="238.44" r="4.5" fill="#2563eb"><title>blocking: 49.548</title></circle>
+<line x1="284.00" y1="238.44" x2="476.00" y2="246.19" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="476.00" cy="246.19" r="4.5" fill="#2563eb"><title>blocking: 46.63</title></circle>
+<line x1="476.00" y1="246.19" x2="668.00" y2="285.23" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="668.00" cy="285.23" r="4.5" fill="#2563eb"><title>blocking: 31.925</title></circle>
+<line x1="668.00" y1="285.23" x2="860.00" y2="309.80" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="860.00" cy="309.80" r="4.5" fill="#2563eb"><title>blocking: 22.673</title></circle>
+<line x1="92.00" y1="436.00" x2="112.00" y2="436.00" stroke="#2563eb" stroke-width="3"/>
+<text x="119.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">blocking</text>
+<circle cx="92.00" cy="234.51" r="4.5" fill="#c2410c"><title>single: 51.028</title></circle>
+<line x1="92.00" y1="234.51" x2="284.00" y2="231.90" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="284.00" cy="231.90" r="4.5" fill="#c2410c"><title>single: 52.013</title></circle>
+<line x1="284.00" y1="231.90" x2="476.00" y2="109.51" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="476.00" cy="109.51" r="4.5" fill="#c2410c"><title>single: 98.106</title></circle>
+<line x1="476.00" y1="109.51" x2="668.00" y2="105.66" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="668.00" cy="105.66" r="4.5" fill="#c2410c"><title>single: 99.556</title></circle>
+<line x1="668.00" y1="105.66" x2="860.00" y2="104.80" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="860.00" cy="104.80" r="4.5" fill="#c2410c"><title>single: 99.882</title></circle>
+<line x1="352.00" y1="436.00" x2="372.00" y2="436.00" stroke="#c2410c" stroke-width="3"/>
+<text x="379.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">single</text>
+<circle cx="92.00" cy="217.30" r="4.5" fill="#15803d"><title>multi: 57.511</title></circle>
+<line x1="92.00" y1="217.30" x2="284.00" y2="132.34" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="284.00" cy="132.34" r="4.5" fill="#15803d"><title>multi: 89.51</title></circle>
+<line x1="284.00" y1="132.34" x2="476.00" y2="116.75" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="476.00" cy="116.75" r="4.5" fill="#15803d"><title>multi: 95.378</title></circle>
+<line x1="476.00" y1="116.75" x2="668.00" y2="121.97" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="668.00" cy="121.97" r="4.5" fill="#15803d"><title>multi: 93.413</title></circle>
+<line x1="668.00" y1="121.97" x2="860.00" y2="103.93" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="860.00" cy="103.93" r="4.5" fill="#15803d"><title>multi: 100.21</title></circle>
+<line x1="612.00" y1="436.00" x2="632.00" y2="436.00" stroke="#15803d" stroke-width="3"/>
+<text x="639.0" y="440.0" text-anchor="start" font-size="12" fill="#334155">multi</text>
+</svg>

@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 
 BUILD_DIR="${1:-build}"
 PORT="${2:-9100}"
-SERVER="$BUILD_DIR/reactor-net"
+SERVER="$BUILD_DIR/reactor-net-raw-echo"
 CLIENT="$BUILD_DIR/echo_client"
 TMP="$(mktemp -d)"
 PASS=0; FAIL=0; SERVER_PID=""

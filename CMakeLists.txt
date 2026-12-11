@@ -1,5 +1,6 @@
+
 cmake_minimum_required(VERSION 3.16)
-project(ReactorNet VERSION 0.3.0 LANGUAGES CXX)
+project(ReactorNet VERSION 0.5.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -7,109 +8,128 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 if(NOT CMAKE_BUILD_TYPE)
-  set(CMAKE_BUILD_TYPE Debug)
+    set(CMAKE_BUILD_TYPE Debug)
 endif()
 
 add_compile_options(-Wall -Wextra -Wpedantic)
 
-# Milestone 1: blocking TCP echo server
-add_executable(reactor-net src/main.cpp src/net_utils.cpp)
-target_include_directories(reactor-net PRIVATE include)
-
-# Milestone 1: blocking TCP echo client
-add_executable(echo_client client/echo_client.cpp src/net_utils.cpp)
-target_include_directories(echo_client PRIVATE include)
-
-# Kiểm thử tích hợp: ctest --test-dir build --output-on-failure
-enable_testing()
-add_test(NAME echo_integration
-         COMMAND ${CMAKE_SOURCE_DIR}/tests/test_echo.sh ${CMAKE_BINARY_DIR})
-
-# Milestone 2/3 - Non-blocking Reactor Protocol Server
-
-add_executable(reactor-net-epoll
-    src/reactor_main.cpp
-    src/reactor_server.cpp
-    src/connection.cpp
-    src/protocol.cpp
-    src/message_handler.cpp
-    src/net_utils.cpp
-)
-
-target_include_directories(reactor-net-epoll PRIVATE include)
-
+set(REACTORNET_SANITIZER "" CACHE STRING "address, undefined, thread, or empty")
+if(REACTORNET_SANITIZER)
+    if(NOT REACTORNET_SANITIZER MATCHES "^(address|undefined|thread)$")
+        message(FATAL_ERROR "Select exactly one sanitizer: address, undefined, thread")
+    endif()
+    add_compile_options(-fsanitize=${REACTORNET_SANITIZER} -fno-omit-frame-pointer -g -fno-sanitize-recover=all)
+    add_link_options(-fsanitize=${REACTORNET_SANITIZER})
+endif()
+find_package(Threads REQUIRED)
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
-add_test(NAME reactor_integration
-         COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_reactor.py
-                 $<TARGET_FILE:reactor-net-epoll> $<TARGET_FILE:protocol_client>)
-set_tests_properties(reactor_integration PROPERTIES TIMEOUT 60)
 
-add_executable(test_protocol
-    tests/test_protocol.cpp
-    src/protocol.cpp
+# ==================== Core Library ====================
+
+add_library(rnp_core STATIC
+    src/protocol.cpp src/message_handler.cpp src/net_utils.cpp
+    src/server_config.cpp src/server_metrics.cpp
+)
+target_include_directories(rnp_core PUBLIC include)
+
+add_library(reactor_core STATIC
+    src/reactor_server.cpp src/connection.cpp src/thread_pool.cpp src/completion_queue.cpp
 )
 
-target_include_directories(test_protocol PRIVATE include)
+target_include_directories(reactor_core PUBLIC include)
+target_link_libraries(reactor_core PUBLIC rnp_core Threads::Threads)
+
+# ==================== Helper ====================
+
+function(add_reactor_executable target source)
+    add_executable(${target} ${source})
+    target_link_libraries(${target} PRIVATE reactor_core)
+endfunction()
+
+# ==================== Server ====================
+
+# Default server: đa luồng (ThreadPool) + non-blocking (epoll).
+add_reactor_executable(reactor-net src/main.cpp)
+# Compatibility target for the current default; shared modules are compiled once.
+add_executable(reactor-net-epoll src/main.cpp)
+target_link_libraries(reactor-net-epoll PRIVATE reactor_core)
+add_reactor_executable(reactor-net-single src/main.cpp)
+target_compile_definitions(reactor-net-single PRIVATE REACTORNET_SINGLE)
+add_executable(reactor-net-blocking src/blocking_rnp_main.cpp)
+target_link_libraries(reactor-net-blocking PRIVATE rnp_core)
+add_executable(reactor-net-raw-echo src/blocking_echo_main.cpp)
+target_link_libraries(reactor-net-raw-echo PRIVATE rnp_core)
+add_library(benchmark_core STATIC benchmark/benchmark_config.cpp benchmark/benchmark_metrics.cpp)
+target_include_directories(benchmark_core PUBLIC benchmark)
+add_executable(benchmark_client benchmark/benchmark_client.cpp)
+target_link_libraries(benchmark_client PRIVATE benchmark_core rnp_core)
+
+# ==================== Clients ====================
+
+add_reactor_executable(echo_client client/echo_client.cpp)
+add_reactor_executable(protocol_client client/protocol_client.cpp)
+
+# ==================== Unit Tests ====================
+
+enable_testing()
+
+function(add_reactor_test target source test_name)
+    add_reactor_executable(${target} ${source})
+    target_compile_options(${target} PRIVATE -UNDEBUG)
+    add_test(NAME ${test_name} COMMAND ${target})
+endfunction()
+
+add_reactor_test(test_protocol
+    tests/test_protocol.cpp protocol_unit)
+
+add_reactor_test(test_message_handler
+    tests/test_message_handler.cpp message_handler_unit)
+
+add_reactor_test(test_connection_protocol
+    tests/test_connection_protocol.cpp connection_protocol_unit)
+
+add_reactor_test(test_thread_pool
+    tests/test_thread_pool.cpp thread_pool_unit)
+
+add_reactor_test(test_completion_queue
+    tests/test_completion_queue.cpp completion_queue_unit)
+
+# ==================== Integration Tests ====================
 
 add_test(
-    NAME protocol_unit
-    COMMAND test_protocol
+    NAME reactor_integration
+    COMMAND ${Python3_EXECUTABLE}
+            ${CMAKE_SOURCE_DIR}/tests/test_reactor.py
+            $<TARGET_FILE:reactor-net>
+            $<TARGET_FILE:protocol_client>
 )
 
-add_executable(protocol_client
-    client/protocol_client.cpp src/protocol.cpp src/net_utils.cpp)
-target_include_directories(protocol_client PRIVATE include)
+add_test(
+    NAME protocol_client_integration
+    COMMAND ${Python3_EXECUTABLE}
+            ${CMAKE_SOURCE_DIR}/tests/test_protocol_client.py
+            $<TARGET_FILE:protocol_client>
+)
 
-add_executable(test_message_handler
-    tests/test_message_handler.cpp src/message_handler.cpp)
-target_include_directories(test_message_handler PRIVATE include)
-add_test(NAME message_handler_unit COMMAND test_message_handler)
-
-add_executable(test_connection_protocol
-    tests/test_connection_protocol.cpp src/connection.cpp
-    src/message_handler.cpp src/protocol.cpp src/net_utils.cpp)
-target_include_directories(test_connection_protocol PRIVATE include)
-add_test(NAME connection_protocol_unit COMMAND test_connection_protocol)
-
-add_test(NAME protocol_client_integration
-         COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_protocol_client.py
-                 $<TARGET_FILE:protocol_client>)
+set_tests_properties(reactor_integration PROPERTIES TIMEOUT 60)
 set_tests_properties(protocol_client_integration PROPERTIES TIMEOUT 45)
 
-find_package(Threads REQUIRED)
-
-add_executable(test_thread_pool
-    tests/test_thread_pool.cpp
-    src/thread_pool.cpp
-)
-
-target_include_directories(
-    test_thread_pool PRIVATE include
-)
-
-target_link_libraries(
-    test_thread_pool PRIVATE Threads::Threads
-)
-
-add_test(
-    NAME thread_pool_unit
-    COMMAND test_thread_pool
-)
-
-add_executable(test_completion_queue
-    tests/test_completion_queue.cpp
-    src/completion_queue.cpp
-)
-
-target_include_directories(
-    test_completion_queue PRIVATE include
-)
-
-target_link_libraries(
-    test_completion_queue PRIVATE Threads::Threads
-)
-
-add_test(
-    NAME completion_queue_unit
-    COMMAND test_completion_queue
-)
+# Milestone 5 tests (Release assertions intentionally enabled).
+add_executable(test_benchmark_units tests/test_benchmark_units.cpp)
+target_link_libraries(test_benchmark_units PRIVATE benchmark_core rnp_core)
+target_compile_options(test_benchmark_units PRIVATE -UNDEBUG)
+add_test(NAME benchmark_client_unit COMMAND test_benchmark_units)
+add_test(NAME benchmark_client_integration
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_benchmark_client.py
+            $<TARGET_FILE:benchmark_client>)
+add_test(NAME baseline_integration
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_milestone5_baselines.py
+            $<TARGET_FILE:reactor-net-blocking> $<TARGET_FILE:reactor-net-single>
+            $<TARGET_FILE:reactor-net-epoll> $<TARGET_FILE:benchmark_client>)
+add_test(NAME reactor_reliability
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_milestone5_reliability.py
+            $<TARGET_FILE:reactor-net>)
+set_tests_properties(benchmark_client_integration baseline_integration reactor_reliability
+    PROPERTIES TIMEOUT 180)
+add_test(NAME benchmark_pipeline_unit
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/test_benchmark_pipeline.py)

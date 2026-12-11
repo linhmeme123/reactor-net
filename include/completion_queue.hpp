@@ -14,7 +14,7 @@ struct Completion
 class CompletionQueue
 {
 public:
-    CompletionQueue();
+    explicit CompletionQueue(bool metrics = false);
 
     ~CompletionQueue();
 
@@ -30,6 +30,7 @@ public:
     bool consume_signal() noexcept;
 
     std::queue<Completion> take_all();
+    std::size_t peak_depth();
 
 private:
     int notify_fd_ = -1;
@@ -37,4 +38,6 @@ private:
     std::queue<Completion> completions_;
 
     std::mutex mutex_;
+    bool metrics_;
+    std::size_t peak_ = 0;
 };

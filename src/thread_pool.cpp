@@ -1,4 +1,5 @@
 #include "thread_pool.hpp"
+#include <algorithm>
 
 #include <utility>
 #include <stdexcept>
@@ -6,8 +7,8 @@
 
 ThreadPool::ThreadPool(
     std::size_t thread_count,
-    std::size_t max_queue_size)
-    : max_queue_size_(max_queue_size)
+    std::size_t max_queue_size, bool metrics)
+    : metrics_(metrics), max_queue_size_(max_queue_size)
 {
     if (thread_count == 0 || max_queue_size == 0)
     {
@@ -51,6 +52,7 @@ bool ThreadPool::submit(Task task)
         }
 
         tasks_.push(std::move(task));
+        if (metrics_) peak_ = std::max(peak_, tasks_.size());
     }
 
     condition_.notify_one();
@@ -117,4 +119,9 @@ void ThreadPool::shutdown()
     }
 
     workers_.clear();
+}
+std::size_t ThreadPool::peak_depth()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
+    return peak_;
 }

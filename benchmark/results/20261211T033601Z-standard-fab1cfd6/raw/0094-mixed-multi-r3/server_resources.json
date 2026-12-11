@@ -1,0 +1,1742 @@
+[
+  {
+    "t": 6053.124691879,
+    "user_s": 0.0,
+    "system_s": 0.0,
+    "rss_kib": 3248,
+    "threads": 5,
+    "fds": 6,
+    "voluntary": 11,
+    "involuntary": 2
+  },
+  {
+    "t": 6053.32558742,
+    "user_s": 0.03,
+    "system_s": 0.11,
+    "rss_kib": 3736,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 6234,
+    "involuntary": 64
+  },
+  {
+    "t": 6053.526475212,
+    "user_s": 0.07,
+    "system_s": 0.27,
+    "rss_kib": 3736,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 12643,
+    "involuntary": 145
+  },
+  {
+    "t": 6053.727511796,
+    "user_s": 0.1,
+    "system_s": 0.42,
+    "rss_kib": 3740,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 19236,
+    "involuntary": 222
+  },
+  {
+    "t": 6053.928603712,
+    "user_s": 0.14,
+    "system_s": 0.56,
+    "rss_kib": 3740,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 25711,
+    "involuntary": 268
+  },
+  {
+    "t": 6054.129566296,
+    "user_s": 0.21,
+    "system_s": 0.69,
+    "rss_kib": 3740,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 32211,
+    "involuntary": 339
+  },
+  {
+    "t": 6054.330524254,
+    "user_s": 0.25,
+    "system_s": 0.83,
+    "rss_kib": 3740,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 38719,
+    "involuntary": 389
+  },
+  {
+    "t": 6054.531476463,
+    "user_s": 0.29,
+    "system_s": 0.97,
+    "rss_kib": 3744,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 45421,
+    "involuntary": 424
+  },
+  {
+    "t": 6054.732466921,
+    "user_s": 0.34,
+    "system_s": 1.11,
+    "rss_kib": 3744,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 52101,
+    "involuntary": 450
+  },
+  {
+    "t": 6054.936388671,
+    "user_s": 0.37,
+    "system_s": 1.27,
+    "rss_kib": 3744,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 58860,
+    "involuntary": 459
+  },
+  {
+    "t": 6055.13771488,
+    "user_s": 0.4,
+    "system_s": 1.42,
+    "rss_kib": 3744,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 65426,
+    "involuntary": 499
+  },
+  {
+    "t": 6055.339122421,
+    "user_s": 0.45,
+    "system_s": 1.56,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 71849,
+    "involuntary": 548
+  },
+  {
+    "t": 6055.540520671,
+    "user_s": 0.49,
+    "system_s": 1.7,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 78590,
+    "involuntary": 613
+  },
+  {
+    "t": 6055.741394297,
+    "user_s": 0.53,
+    "system_s": 1.84,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 85143,
+    "involuntary": 672
+  },
+  {
+    "t": 6055.942504422,
+    "user_s": 0.58,
+    "system_s": 1.98,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 91734,
+    "involuntary": 707
+  },
+  {
+    "t": 6056.145167297,
+    "user_s": 0.63,
+    "system_s": 2.12,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 98360,
+    "involuntary": 753
+  },
+  {
+    "t": 6056.34854238,
+    "user_s": 0.67,
+    "system_s": 2.27,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 105150,
+    "involuntary": 838
+  },
+  {
+    "t": 6056.54966388,
+    "user_s": 0.71,
+    "system_s": 2.41,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 113601,
+    "involuntary": 914
+  },
+  {
+    "t": 6056.75122963,
+    "user_s": 0.76,
+    "system_s": 2.56,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 121020,
+    "involuntary": 1049
+  },
+  {
+    "t": 6056.952545922,
+    "user_s": 0.81,
+    "system_s": 2.7,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 127389,
+    "involuntary": 1133
+  },
+  {
+    "t": 6057.153951172,
+    "user_s": 0.84,
+    "system_s": 2.85,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 134043,
+    "involuntary": 1199
+  },
+  {
+    "t": 6057.355991714,
+    "user_s": 0.88,
+    "system_s": 3.0,
+    "rss_kib": 3748,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 140712,
+    "involuntary": 1252
+  },
+  {
+    "t": 6057.558059172,
+    "user_s": 0.92,
+    "system_s": 3.15,
+    "rss_kib": 3752,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 151295,
+    "involuntary": 1680
+  },
+  {
+    "t": 6057.759601839,
+    "user_s": 0.97,
+    "system_s": 3.29,
+    "rss_kib": 3752,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 157959,
+    "involuntary": 1726
+  },
+  {
+    "t": 6057.960525631,
+    "user_s": 1.0,
+    "system_s": 3.44,
+    "rss_kib": 3752,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 164518,
+    "involuntary": 1785
+  },
+  {
+    "t": 6058.162562173,
+    "user_s": 1.03,
+    "system_s": 3.6,
+    "rss_kib": 4152,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 171167,
+    "involuntary": 1842
+  },
+  {
+    "t": 6058.363575673,
+    "user_s": 1.08,
+    "system_s": 3.74,
+    "rss_kib": 4152,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 177715,
+    "involuntary": 1927
+  },
+  {
+    "t": 6058.565998173,
+    "user_s": 1.12,
+    "system_s": 3.89,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 185509,
+    "involuntary": 2002
+  },
+  {
+    "t": 6058.766593923,
+    "user_s": 1.15,
+    "system_s": 4.05,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 192100,
+    "involuntary": 2111
+  },
+  {
+    "t": 6058.96763284,
+    "user_s": 1.19,
+    "system_s": 4.2,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 198499,
+    "involuntary": 2183
+  },
+  {
+    "t": 6059.168495507,
+    "user_s": 1.24,
+    "system_s": 4.33,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 205118,
+    "involuntary": 2243
+  },
+  {
+    "t": 6059.371132548,
+    "user_s": 1.27,
+    "system_s": 4.49,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 211594,
+    "involuntary": 2323
+  },
+  {
+    "t": 6059.572458257,
+    "user_s": 1.31,
+    "system_s": 4.63,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 218196,
+    "involuntary": 2403
+  },
+  {
+    "t": 6059.77357434,
+    "user_s": 1.35,
+    "system_s": 4.78,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 224727,
+    "involuntary": 2475
+  },
+  {
+    "t": 6059.974419132,
+    "user_s": 1.39,
+    "system_s": 4.93,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 231259,
+    "involuntary": 2536
+  },
+  {
+    "t": 6060.175384215,
+    "user_s": 1.43,
+    "system_s": 5.07,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 237859,
+    "involuntary": 2623
+  },
+  {
+    "t": 6060.376851757,
+    "user_s": 1.47,
+    "system_s": 5.23,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 244583,
+    "involuntary": 2669
+  },
+  {
+    "t": 6060.582400341,
+    "user_s": 1.5,
+    "system_s": 5.38,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 251181,
+    "involuntary": 2752
+  },
+  {
+    "t": 6060.784637924,
+    "user_s": 1.54,
+    "system_s": 5.53,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 257787,
+    "involuntary": 2834
+  },
+  {
+    "t": 6060.989100257,
+    "user_s": 1.57,
+    "system_s": 5.69,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 264288,
+    "involuntary": 2884
+  },
+  {
+    "t": 6061.190478174,
+    "user_s": 1.62,
+    "system_s": 5.83,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 270855,
+    "involuntary": 2951
+  },
+  {
+    "t": 6061.391445216,
+    "user_s": 1.66,
+    "system_s": 5.97,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 277454,
+    "involuntary": 2997
+  },
+  {
+    "t": 6061.592996883,
+    "user_s": 1.7,
+    "system_s": 6.11,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 284271,
+    "involuntary": 3024
+  },
+  {
+    "t": 6061.794488258,
+    "user_s": 1.75,
+    "system_s": 6.25,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 292300,
+    "involuntary": 3081
+  },
+  {
+    "t": 6061.995624133,
+    "user_s": 1.79,
+    "system_s": 6.4,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 298786,
+    "involuntary": 3124
+  },
+  {
+    "t": 6062.196643716,
+    "user_s": 1.84,
+    "system_s": 6.54,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 305228,
+    "involuntary": 3198
+  },
+  {
+    "t": 6062.397851925,
+    "user_s": 1.88,
+    "system_s": 6.68,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 311912,
+    "involuntary": 3265
+  },
+  {
+    "t": 6062.600389049,
+    "user_s": 1.93,
+    "system_s": 6.82,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 318728,
+    "involuntary": 3360
+  },
+  {
+    "t": 6062.802902507,
+    "user_s": 1.97,
+    "system_s": 6.96,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 326181,
+    "involuntary": 3447
+  },
+  {
+    "t": 6063.003889966,
+    "user_s": 2.03,
+    "system_s": 7.09,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 333050,
+    "involuntary": 3533
+  },
+  {
+    "t": 6063.204668632,
+    "user_s": 2.06,
+    "system_s": 7.24,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 339649,
+    "involuntary": 3633
+  },
+  {
+    "t": 6063.406233008,
+    "user_s": 2.1,
+    "system_s": 7.4,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 346522,
+    "involuntary": 3699
+  },
+  {
+    "t": 6063.607510799,
+    "user_s": 2.13,
+    "system_s": 7.55,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 353457,
+    "involuntary": 3820
+  },
+  {
+    "t": 6063.809047591,
+    "user_s": 2.17,
+    "system_s": 7.7,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 360095,
+    "involuntary": 3878
+  },
+  {
+    "t": 6064.010663508,
+    "user_s": 2.21,
+    "system_s": 7.85,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 366863,
+    "involuntary": 3930
+  },
+  {
+    "t": 6064.212036508,
+    "user_s": 2.25,
+    "system_s": 8.0,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 373620,
+    "involuntary": 3974
+  },
+  {
+    "t": 6064.4125463,
+    "user_s": 2.3,
+    "system_s": 8.13,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 380293,
+    "involuntary": 4016
+  },
+  {
+    "t": 6064.613559175,
+    "user_s": 2.35,
+    "system_s": 8.27,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 387186,
+    "involuntary": 4063
+  },
+  {
+    "t": 6064.814534925,
+    "user_s": 2.38,
+    "system_s": 8.43,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 393724,
+    "involuntary": 4148
+  },
+  {
+    "t": 6065.017255508,
+    "user_s": 2.42,
+    "system_s": 8.57,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 400305,
+    "involuntary": 4200
+  },
+  {
+    "t": 6065.21943605,
+    "user_s": 2.45,
+    "system_s": 8.72,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 406870,
+    "involuntary": 4263
+  },
+  {
+    "t": 6065.420497175,
+    "user_s": 2.5,
+    "system_s": 8.87,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 413543,
+    "involuntary": 4323
+  },
+  {
+    "t": 6065.621428967,
+    "user_s": 2.54,
+    "system_s": 9.01,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 419912,
+    "involuntary": 4346
+  },
+  {
+    "t": 6065.823640259,
+    "user_s": 2.58,
+    "system_s": 9.16,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 427195,
+    "involuntary": 4390
+  },
+  {
+    "t": 6066.024458259,
+    "user_s": 2.63,
+    "system_s": 9.29,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 434102,
+    "involuntary": 4448
+  },
+  {
+    "t": 6066.230438342,
+    "user_s": 2.67,
+    "system_s": 9.44,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 442210,
+    "involuntary": 4514
+  },
+  {
+    "t": 6066.431452884,
+    "user_s": 2.71,
+    "system_s": 9.59,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 448714,
+    "involuntary": 4557
+  },
+  {
+    "t": 6066.632438634,
+    "user_s": 2.75,
+    "system_s": 9.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 455450,
+    "involuntary": 4635
+  },
+  {
+    "t": 6066.833503634,
+    "user_s": 2.8,
+    "system_s": 9.87,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 461865,
+    "involuntary": 4721
+  },
+  {
+    "t": 6067.039049884,
+    "user_s": 2.85,
+    "system_s": 10.02,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 468524,
+    "involuntary": 4750
+  },
+  {
+    "t": 6067.240427468,
+    "user_s": 2.88,
+    "system_s": 10.17,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 475382,
+    "involuntary": 4813
+  },
+  {
+    "t": 6067.441444259,
+    "user_s": 2.92,
+    "system_s": 10.31,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 481868,
+    "involuntary": 4854
+  },
+  {
+    "t": 6067.642805926,
+    "user_s": 2.97,
+    "system_s": 10.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 488567,
+    "involuntary": 4910
+  },
+  {
+    "t": 6067.847935343,
+    "user_s": 3.01,
+    "system_s": 10.6,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 495090,
+    "involuntary": 4950
+  },
+  {
+    "t": 6068.050339885,
+    "user_s": 3.06,
+    "system_s": 10.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 501808,
+    "involuntary": 5011
+  },
+  {
+    "t": 6068.252674968,
+    "user_s": 3.1,
+    "system_s": 10.89,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 508278,
+    "involuntary": 5060
+  },
+  {
+    "t": 6068.45339851,
+    "user_s": 3.14,
+    "system_s": 11.03,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 514748,
+    "involuntary": 5119
+  },
+  {
+    "t": 6068.654431302,
+    "user_s": 3.18,
+    "system_s": 11.18,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 521252,
+    "involuntary": 5167
+  },
+  {
+    "t": 6068.857753802,
+    "user_s": 3.22,
+    "system_s": 11.32,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 527990,
+    "involuntary": 5209
+  },
+  {
+    "t": 6069.058956594,
+    "user_s": 3.27,
+    "system_s": 11.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 534451,
+    "involuntary": 5272
+  },
+  {
+    "t": 6069.260417469,
+    "user_s": 3.33,
+    "system_s": 11.59,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 541154,
+    "involuntary": 5326
+  },
+  {
+    "t": 6069.461378594,
+    "user_s": 3.37,
+    "system_s": 11.73,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 547771,
+    "involuntary": 5394
+  },
+  {
+    "t": 6069.667418469,
+    "user_s": 3.42,
+    "system_s": 11.88,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 554621,
+    "involuntary": 5455
+  },
+  {
+    "t": 6069.869902886,
+    "user_s": 3.45,
+    "system_s": 12.03,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 561311,
+    "involuntary": 5523
+  },
+  {
+    "t": 6070.070814261,
+    "user_s": 3.51,
+    "system_s": 12.16,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 567902,
+    "involuntary": 5567
+  },
+  {
+    "t": 6070.272847761,
+    "user_s": 3.55,
+    "system_s": 12.3,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 574598,
+    "involuntary": 5604
+  },
+  {
+    "t": 6070.473627261,
+    "user_s": 3.6,
+    "system_s": 12.44,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 581246,
+    "involuntary": 5703
+  },
+  {
+    "t": 6070.675741011,
+    "user_s": 3.64,
+    "system_s": 12.59,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 587851,
+    "involuntary": 5778
+  },
+  {
+    "t": 6070.877529594,
+    "user_s": 3.68,
+    "system_s": 12.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 594534,
+    "involuntary": 5845
+  },
+  {
+    "t": 6071.078452928,
+    "user_s": 3.73,
+    "system_s": 12.88,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 601150,
+    "involuntary": 5899
+  },
+  {
+    "t": 6071.279422428,
+    "user_s": 3.77,
+    "system_s": 13.02,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 607694,
+    "involuntary": 5954
+  },
+  {
+    "t": 6071.480655886,
+    "user_s": 3.82,
+    "system_s": 13.16,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 614390,
+    "involuntary": 6012
+  },
+  {
+    "t": 6071.681884387,
+    "user_s": 3.86,
+    "system_s": 13.3,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 620954,
+    "involuntary": 6072
+  },
+  {
+    "t": 6071.883173678,
+    "user_s": 3.91,
+    "system_s": 13.44,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 627518,
+    "involuntary": 6143
+  },
+  {
+    "t": 6072.08443047,
+    "user_s": 3.96,
+    "system_s": 13.58,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 634220,
+    "involuntary": 6196
+  },
+  {
+    "t": 6072.287457803,
+    "user_s": 4.0,
+    "system_s": 13.72,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 641000,
+    "involuntary": 6249
+  },
+  {
+    "t": 6072.488387762,
+    "user_s": 4.05,
+    "system_s": 13.87,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 647723,
+    "involuntary": 6305
+  },
+  {
+    "t": 6072.689425137,
+    "user_s": 4.08,
+    "system_s": 14.02,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 654372,
+    "involuntary": 6357
+  },
+  {
+    "t": 6072.891267345,
+    "user_s": 4.14,
+    "system_s": 14.14,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 660845,
+    "involuntary": 6404
+  },
+  {
+    "t": 6073.092423929,
+    "user_s": 4.18,
+    "system_s": 14.3,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 667360,
+    "involuntary": 6459
+  },
+  {
+    "t": 6073.294055554,
+    "user_s": 4.22,
+    "system_s": 14.43,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 673952,
+    "involuntary": 6517
+  },
+  {
+    "t": 6073.495416096,
+    "user_s": 4.28,
+    "system_s": 14.57,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 680607,
+    "involuntary": 6602
+  },
+  {
+    "t": 6073.696441179,
+    "user_s": 4.32,
+    "system_s": 14.72,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 687156,
+    "involuntary": 6695
+  },
+  {
+    "t": 6073.897380971,
+    "user_s": 4.36,
+    "system_s": 14.86,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 693720,
+    "involuntary": 6740
+  },
+  {
+    "t": 6074.098454763,
+    "user_s": 4.41,
+    "system_s": 15.0,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 700289,
+    "involuntary": 6822
+  },
+  {
+    "t": 6074.300894388,
+    "user_s": 4.45,
+    "system_s": 15.15,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 706785,
+    "involuntary": 6856
+  },
+  {
+    "t": 6074.501407138,
+    "user_s": 4.48,
+    "system_s": 15.3,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 713226,
+    "involuntary": 6925
+  },
+  {
+    "t": 6074.70564493,
+    "user_s": 4.52,
+    "system_s": 15.45,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 719775,
+    "involuntary": 6980
+  },
+  {
+    "t": 6074.906497346,
+    "user_s": 4.58,
+    "system_s": 15.59,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 726346,
+    "involuntary": 7056
+  },
+  {
+    "t": 6075.10787693,
+    "user_s": 4.62,
+    "system_s": 15.73,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 732924,
+    "involuntary": 7146
+  },
+  {
+    "t": 6075.308451222,
+    "user_s": 4.68,
+    "system_s": 15.86,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 739390,
+    "involuntary": 7228
+  },
+  {
+    "t": 6075.509551263,
+    "user_s": 4.72,
+    "system_s": 16.0,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 745809,
+    "involuntary": 7272
+  },
+  {
+    "t": 6075.710640097,
+    "user_s": 4.76,
+    "system_s": 16.14,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 752307,
+    "involuntary": 7310
+  },
+  {
+    "t": 6075.911397972,
+    "user_s": 4.81,
+    "system_s": 16.28,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 758809,
+    "involuntary": 7373
+  },
+  {
+    "t": 6076.112406722,
+    "user_s": 4.85,
+    "system_s": 16.43,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 765563,
+    "involuntary": 7468
+  },
+  {
+    "t": 6076.314352347,
+    "user_s": 4.9,
+    "system_s": 16.56,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 772300,
+    "involuntary": 7505
+  },
+  {
+    "t": 6076.51545218,
+    "user_s": 4.95,
+    "system_s": 16.7,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 778869,
+    "involuntary": 7566
+  },
+  {
+    "t": 6076.718307181,
+    "user_s": 4.99,
+    "system_s": 16.85,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 785512,
+    "involuntary": 7626
+  },
+  {
+    "t": 6076.920558264,
+    "user_s": 5.04,
+    "system_s": 16.99,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 791920,
+    "involuntary": 7697
+  },
+  {
+    "t": 6077.124106431,
+    "user_s": 5.08,
+    "system_s": 17.14,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 798641,
+    "involuntary": 7752
+  },
+  {
+    "t": 6077.327969014,
+    "user_s": 5.12,
+    "system_s": 17.28,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 805173,
+    "involuntary": 7826
+  },
+  {
+    "t": 6077.529410514,
+    "user_s": 5.18,
+    "system_s": 17.41,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 811938,
+    "involuntary": 7899
+  },
+  {
+    "t": 6077.730394556,
+    "user_s": 5.22,
+    "system_s": 17.56,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 818636,
+    "involuntary": 7985
+  },
+  {
+    "t": 6077.93156114,
+    "user_s": 5.27,
+    "system_s": 17.7,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 825374,
+    "involuntary": 8017
+  },
+  {
+    "t": 6078.132475473,
+    "user_s": 5.31,
+    "system_s": 17.85,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 832099,
+    "involuntary": 8106
+  },
+  {
+    "t": 6078.335986056,
+    "user_s": 5.35,
+    "system_s": 18.0,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 838718,
+    "involuntary": 8183
+  },
+  {
+    "t": 6078.537625265,
+    "user_s": 5.39,
+    "system_s": 18.14,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 845288,
+    "involuntary": 8258
+  },
+  {
+    "t": 6078.74122564,
+    "user_s": 5.43,
+    "system_s": 18.29,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 852160,
+    "involuntary": 8323
+  },
+  {
+    "t": 6078.942514307,
+    "user_s": 5.47,
+    "system_s": 18.44,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 858810,
+    "involuntary": 8405
+  },
+  {
+    "t": 6079.143462848,
+    "user_s": 5.53,
+    "system_s": 18.57,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 865332,
+    "involuntary": 8458
+  },
+  {
+    "t": 6079.34441489,
+    "user_s": 5.57,
+    "system_s": 18.71,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 871745,
+    "involuntary": 8528
+  },
+  {
+    "t": 6079.545565932,
+    "user_s": 5.62,
+    "system_s": 18.85,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 878058,
+    "involuntary": 8596
+  },
+  {
+    "t": 6079.746531474,
+    "user_s": 5.65,
+    "system_s": 19.0,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 884800,
+    "involuntary": 8684
+  },
+  {
+    "t": 6079.949724974,
+    "user_s": 5.7,
+    "system_s": 19.14,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 891265,
+    "involuntary": 8799
+  },
+  {
+    "t": 6080.150780641,
+    "user_s": 5.74,
+    "system_s": 19.3,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 897824,
+    "involuntary": 8864
+  },
+  {
+    "t": 6080.351459641,
+    "user_s": 5.78,
+    "system_s": 19.44,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 904457,
+    "involuntary": 8928
+  },
+  {
+    "t": 6080.554850141,
+    "user_s": 5.82,
+    "system_s": 19.59,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 910986,
+    "involuntary": 8984
+  },
+  {
+    "t": 6080.755428599,
+    "user_s": 5.86,
+    "system_s": 19.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 917562,
+    "involuntary": 9056
+  },
+  {
+    "t": 6080.956429516,
+    "user_s": 5.9,
+    "system_s": 19.89,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 923901,
+    "involuntary": 9140
+  },
+  {
+    "t": 6081.157384724,
+    "user_s": 5.94,
+    "system_s": 20.03,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 930521,
+    "involuntary": 9221
+  },
+  {
+    "t": 6081.358506641,
+    "user_s": 5.98,
+    "system_s": 20.17,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 937120,
+    "involuntary": 9260
+  },
+  {
+    "t": 6081.562370641,
+    "user_s": 6.03,
+    "system_s": 20.32,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 943764,
+    "involuntary": 9348
+  },
+  {
+    "t": 6081.763471475,
+    "user_s": 6.08,
+    "system_s": 20.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 950187,
+    "involuntary": 9410
+  },
+  {
+    "t": 6081.964404183,
+    "user_s": 6.12,
+    "system_s": 20.6,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 956692,
+    "involuntary": 9481
+  },
+  {
+    "t": 6082.165396683,
+    "user_s": 6.16,
+    "system_s": 20.75,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 963150,
+    "involuntary": 9566
+  },
+  {
+    "t": 6082.366381142,
+    "user_s": 6.2,
+    "system_s": 20.9,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 969828,
+    "involuntary": 9632
+  },
+  {
+    "t": 6082.567612475,
+    "user_s": 6.24,
+    "system_s": 21.04,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 976358,
+    "involuntary": 9723
+  },
+  {
+    "t": 6082.768410308,
+    "user_s": 6.29,
+    "system_s": 21.19,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 982856,
+    "involuntary": 9794
+  },
+  {
+    "t": 6082.969440892,
+    "user_s": 6.34,
+    "system_s": 21.32,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 989285,
+    "involuntary": 9843
+  },
+  {
+    "t": 6083.170420184,
+    "user_s": 6.39,
+    "system_s": 21.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 995748,
+    "involuntary": 9896
+  },
+  {
+    "t": 6083.371745184,
+    "user_s": 6.44,
+    "system_s": 21.6,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1002418,
+    "involuntary": 9956
+  },
+  {
+    "t": 6083.572646892,
+    "user_s": 6.48,
+    "system_s": 21.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1009055,
+    "involuntary": 10048
+  },
+  {
+    "t": 6083.773740517,
+    "user_s": 6.52,
+    "system_s": 21.89,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1015555,
+    "involuntary": 10110
+  },
+  {
+    "t": 6083.974433517,
+    "user_s": 6.57,
+    "system_s": 22.03,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1021948,
+    "involuntary": 10187
+  },
+  {
+    "t": 6084.175419226,
+    "user_s": 6.62,
+    "system_s": 22.17,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1028764,
+    "involuntary": 10259
+  },
+  {
+    "t": 6084.376403684,
+    "user_s": 6.65,
+    "system_s": 22.32,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1035341,
+    "involuntary": 10333
+  },
+  {
+    "t": 6084.577448976,
+    "user_s": 6.7,
+    "system_s": 22.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1041881,
+    "involuntary": 10406
+  },
+  {
+    "t": 6084.778770143,
+    "user_s": 6.74,
+    "system_s": 22.61,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1048530,
+    "involuntary": 10464
+  },
+  {
+    "t": 6084.979434226,
+    "user_s": 6.8,
+    "system_s": 22.74,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1054986,
+    "involuntary": 10511
+  },
+  {
+    "t": 6085.183703101,
+    "user_s": 6.84,
+    "system_s": 22.88,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1061769,
+    "involuntary": 10573
+  },
+  {
+    "t": 6085.388553726,
+    "user_s": 6.89,
+    "system_s": 23.02,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1068394,
+    "involuntary": 10643
+  },
+  {
+    "t": 6085.590875768,
+    "user_s": 6.93,
+    "system_s": 23.16,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1075897,
+    "involuntary": 10686
+  },
+  {
+    "t": 6085.79518756,
+    "user_s": 6.97,
+    "system_s": 23.31,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1082458,
+    "involuntary": 10745
+  },
+  {
+    "t": 6085.996408393,
+    "user_s": 7.01,
+    "system_s": 23.46,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1088968,
+    "involuntary": 10787
+  },
+  {
+    "t": 6086.197456685,
+    "user_s": 7.05,
+    "system_s": 23.61,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1095522,
+    "involuntary": 10871
+  },
+  {
+    "t": 6086.398536977,
+    "user_s": 7.08,
+    "system_s": 23.76,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1102036,
+    "involuntary": 10932
+  },
+  {
+    "t": 6086.599498352,
+    "user_s": 7.12,
+    "system_s": 23.91,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1108711,
+    "involuntary": 10966
+  },
+  {
+    "t": 6086.802597935,
+    "user_s": 7.17,
+    "system_s": 24.05,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1114952,
+    "involuntary": 11053
+  },
+  {
+    "t": 6087.00365581,
+    "user_s": 7.22,
+    "system_s": 24.18,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1121651,
+    "involuntary": 11091
+  },
+  {
+    "t": 6087.204483144,
+    "user_s": 7.25,
+    "system_s": 24.34,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1128169,
+    "involuntary": 11180
+  },
+  {
+    "t": 6087.405678852,
+    "user_s": 7.3,
+    "system_s": 24.48,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1134837,
+    "involuntary": 11265
+  },
+  {
+    "t": 6087.606513061,
+    "user_s": 7.35,
+    "system_s": 24.62,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1141334,
+    "involuntary": 11322
+  },
+  {
+    "t": 6087.807594019,
+    "user_s": 7.4,
+    "system_s": 24.75,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1147975,
+    "involuntary": 11405
+  },
+  {
+    "t": 6088.008581519,
+    "user_s": 7.44,
+    "system_s": 24.9,
+    "rss_kib": 4156,
+    "threads": 5,
+    "fds": 106,
+    "voluntary": 1155350,
+    "involuntary": 11455
+  }
+]
